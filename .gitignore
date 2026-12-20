@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+quickstart.png
+paper/*.tex
+paper/figures/
+data/
+*.pth

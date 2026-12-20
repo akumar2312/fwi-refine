@@ -1,0 +1,10 @@
+# refinement (src/mfwi.py, src/hybrid.py) and the quickstart
+jax>=0.4.30          # with CUDA support for GPU runs (pip install "jax[cuda12]"); tested with 0.4.38 on CPU and Colab's JAX on A100
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pandas>=2.0          # summaries in notebooks 04-05
+# InversionNet training and prediction (notebooks 03-05): PyTorch and the official OpenFWI code,
+# https://github.com/lanl/OpenFWI at commit 48754806b7b4c5877259c6b958a87f4513fcdc0b (the notebooks clone it);
+# pytorch_ssim from that repository computes the OpenFWI SSIM.
+torch>=2.1

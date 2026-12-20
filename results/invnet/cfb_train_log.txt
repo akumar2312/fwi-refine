@@ -1,0 +1,1469 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797721901.316372    3378 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797721903.140632    3378 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797721908.866384    3378 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Namespace(device='cuda', dataset='curvefault-b', file_size=None, anno_path='split_files', train_anno='split_files/curvefault_b_train_local.txt', val_anno='split_files/curvefault_b_val_local.txt', output_path='/content/drive/MyDrive/fwi_refine/results/invnet/cfb_invnet_l1/', log_path='Invnet_models/cfb_invnet_l1/', save_name='cfb_invnet_l1', suffix=None, model='InversionNet', up_mode=None, sample_spatial=1.0, sample_temporal=1, batch_size=256, lr=0.0001, lr_milestones=[], momentum=0.9, weight_decay=0.0001, lr_gamma=0.1, lr_warmup_epochs=0, epoch_block=40, num_block=3, workers=10, k=1, print_freq=50, resume=None, start_epoch=0, lambda_g1v=1.0, lambda_g2v=0.0, sync_bn=False, world_size=1, dist_url='env://', tensorboard=False, epochs=120)
+torch version:  2.14.1+cu130
+torchvision version:  0.29.1+cu130
+Not using distributed mode
+Loading data
+Loading training data
+Loading validation data
+Creating data loaders
+Creating model
+Start training
+Epoch: [0]  [  0/187]  eta: 1:19:49  lr: 0.0001  samples/s: 17.186  loss: 0.7139 (0.7139)  loss_g1v: 0.7139 (0.7139)  loss_g2v: 0.7509 (0.7509)  time: 25.6139  data: 10.7182  max mem: 24715
+Epoch: [0]  [ 50/187]  eta: 0:02:30  lr: 0.0001  samples/s: 986.583  loss: 0.2508 (0.2991)  loss_g1v: 0.2508 (0.2991)  loss_g2v: 0.1092 (0.1617)  time: 0.8700  data: 0.6043  max mem: 24715
+Epoch: [0]  [100/187]  eta: 0:01:25  lr: 0.0001  samples/s: 989.247  loss: 0.2342 (0.2695)  loss_g1v: 0.2342 (0.2695)  loss_g2v: 0.1003 (0.1326)  time: 0.8573  data: 0.5914  max mem: 24715
+Epoch: [0]  [150/187]  eta: 0:00:33  lr: 0.0001  samples/s: 990.710  loss: 0.2210 (0.2550)  loss_g1v: 0.2210 (0.2550)  loss_g2v: 0.0906 (0.1198)  time: 0.7803  data: 0.5176  max mem: 24715
+Epoch: [0] Total time: 0:02:42
+Test:  [ 0/24]  eta: 0:02:30  loss: 0.2197 (0.2197)  loss_g1v: 0.2197 (0.2197)  loss_g2v: 0.0899 (0.0899)  time: 6.2509  data: 6.1608  max mem: 24715
+Test:  [20/24]  eta: 0:00:02  loss: 0.2233 (0.2230)  loss_g1v: 0.2233 (0.2230)  loss_g2v: 0.0925 (0.0926)  time: 0.3218  data: 0.2316  max mem: 24715
+Test: Total time: 0:00:14
+ * Loss 0.22301406
+
+saving checkpoint at epoch:  0
+current best loss:  0.22301405730346838
+current best epoch:  0
+Epoch: [1]  [  0/187]  eta: 0:10:42  lr: 0.0001  samples/s: 901.349  loss: 0.2122 (0.2122)  loss_g1v: 0.2122 (0.2122)  loss_g2v: 0.0837 (0.0837)  time: 3.4351  data: 3.1509  max mem: 24715
+Epoch: [1]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 988.109  loss: 0.2069 (0.2087)  loss_g1v: 0.2069 (0.2087)  loss_g2v: 0.0810 (0.0825)  time: 0.2774  data: 0.0005  max mem: 24715
+Epoch: [1]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 990.951  loss: 0.2010 (0.2055)  loss_g1v: 0.2010 (0.2055)  loss_g2v: 0.0780 (0.0806)  time: 0.2728  data: 0.0005  max mem: 24715
+Epoch: [1]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 992.196  loss: 0.1970 (0.2032)  loss_g1v: 0.1970 (0.2032)  loss_g2v: 0.0757 (0.0791)  time: 0.2787  data: 0.0004  max mem: 24715
+Epoch: [1] Total time: 0:00:58
+Test:  [ 0/24]  eta: 0:01:04  loss: 0.2051 (0.2051)  loss_g1v: 0.2051 (0.2051)  loss_g2v: 0.0809 (0.0809)  time: 2.7061  data: 2.6162  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.2051 (0.2045)  loss_g1v: 0.2051 (0.2045)  loss_g2v: 0.0812 (0.0806)  time: 0.1752  data: 0.0778  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.20462288
+
+saving checkpoint at epoch:  1
+current best loss:  0.20462287527819475
+current best epoch:  1
+Epoch: [2]  [  0/187]  eta: 0:07:05  lr: 0.0001  samples/s: 922.010  loss: 0.1894 (0.1894)  loss_g1v: 0.1894 (0.1894)  loss_g2v: 0.0684 (0.0684)  time: 2.2752  data: 1.9974  max mem: 24715
+Epoch: [2]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.151  loss: 0.1883 (0.1888)  loss_g1v: 0.1883 (0.1888)  loss_g2v: 0.0702 (0.0702)  time: 0.2783  data: 0.0005  max mem: 24715
+Epoch: [2]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 990.359  loss: 0.1859 (0.1873)  loss_g1v: 0.1859 (0.1873)  loss_g2v: 0.0687 (0.0695)  time: 0.2702  data: 0.0005  max mem: 24715
+Epoch: [2]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 990.122  loss: 0.1841 (0.1862)  loss_g1v: 0.1841 (0.1862)  loss_g2v: 0.0679 (0.0688)  time: 0.2760  data: 0.0005  max mem: 24715
+Epoch: [2] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:13  loss: 0.1934 (0.1934)  loss_g1v: 0.1934 (0.1934)  loss_g2v: 0.0732 (0.0732)  time: 3.0730  data: 2.9825  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1910 (0.1915)  loss_g1v: 0.1910 (0.1915)  loss_g2v: 0.0722 (0.0724)  time: 0.1597  data: 0.0690  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.19117641
+
+saving checkpoint at epoch:  2
+current best loss:  0.1911764138688644
+current best epoch:  2
+Epoch: [3]  [  0/187]  eta: 0:09:17  lr: 0.0001  samples/s: 790.593  loss: 0.1796 (0.1796)  loss_g1v: 0.1796 (0.1796)  loss_g2v: 0.0648 (0.0648)  time: 2.9803  data: 2.6564  max mem: 24715
+Epoch: [3]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 883.682  loss: 0.1758 (0.1761)  loss_g1v: 0.1758 (0.1761)  loss_g2v: 0.0630 (0.0630)  time: 0.2806  data: 0.0005  max mem: 24715
+Epoch: [3]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.867  loss: 0.1749 (0.1758)  loss_g1v: 0.1749 (0.1758)  loss_g2v: 0.0624 (0.0629)  time: 0.2778  data: 0.0036  max mem: 24715
+Epoch: [3]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 743.581  loss: 0.1716 (0.1749)  loss_g1v: 0.1716 (0.1749)  loss_g2v: 0.0601 (0.0624)  time: 0.2852  data: 0.0004  max mem: 24715
+Epoch: [3] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:00  loss: 0.1833 (0.1833)  loss_g1v: 0.1833 (0.1833)  loss_g2v: 0.0684 (0.0684)  time: 2.5215  data: 2.4313  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1844 (0.1848)  loss_g1v: 0.1844 (0.1848)  loss_g2v: 0.0676 (0.0680)  time: 0.1924  data: 0.0940  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.18489026
+
+saving checkpoint at epoch:  3
+current best loss:  0.18489026029904684
+current best epoch:  3
+Epoch: [4]  [  0/187]  eta: 0:06:47  lr: 0.0001  samples/s: 936.688  loss: 0.1766 (0.1766)  loss_g1v: 0.1766 (0.1766)  loss_g2v: 0.0623 (0.0623)  time: 2.1788  data: 1.9052  max mem: 24715
+Epoch: [4]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 985.636  loss: 0.1661 (0.1665)  loss_g1v: 0.1661 (0.1665)  loss_g2v: 0.0570 (0.0577)  time: 0.2811  data: 0.0005  max mem: 24715
+Epoch: [4]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.374  loss: 0.1674 (0.1668)  loss_g1v: 0.1674 (0.1668)  loss_g2v: 0.0584 (0.0579)  time: 0.2710  data: 0.0005  max mem: 24715
+Epoch: [4]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.283  loss: 0.1642 (0.1663)  loss_g1v: 0.1642 (0.1663)  loss_g2v: 0.0562 (0.0576)  time: 0.2718  data: 0.0005  max mem: 24715
+Epoch: [4] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:07  loss: 0.1836 (0.1836)  loss_g1v: 0.1836 (0.1836)  loss_g2v: 0.0697 (0.0697)  time: 2.7986  data: 2.7088  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1835 (0.1836)  loss_g1v: 0.1835 (0.1836)  loss_g2v: 0.0689 (0.0691)  time: 0.1675  data: 0.0748  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.18337329
+
+saving checkpoint at epoch:  4
+current best loss:  0.18337329477071762
+current best epoch:  4
+Epoch: [5]  [  0/187]  eta: 0:10:02  lr: 0.0001  samples/s: 701.560  loss: 0.1568 (0.1568)  loss_g1v: 0.1568 (0.1568)  loss_g2v: 0.0530 (0.0530)  time: 3.2225  data: 2.8574  max mem: 24715
+Epoch: [5]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 762.458  loss: 0.1589 (0.1591)  loss_g1v: 0.1589 (0.1591)  loss_g2v: 0.0535 (0.0537)  time: 0.2756  data: 0.0005  max mem: 24715
+Epoch: [5]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 918.436  loss: 0.1587 (0.1591)  loss_g1v: 0.1587 (0.1591)  loss_g2v: 0.0535 (0.0537)  time: 0.2844  data: 0.0004  max mem: 24715
+Epoch: [5]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.093  loss: 0.1587 (0.1592)  loss_g1v: 0.1587 (0.1592)  loss_g2v: 0.0537 (0.0538)  time: 0.2926  data: 0.0004  max mem: 24715
+Epoch: [5] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:00  loss: 0.1788 (0.1788)  loss_g1v: 0.1788 (0.1788)  loss_g2v: 0.0658 (0.0658)  time: 2.5329  data: 2.4411  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1753 (0.1760)  loss_g1v: 0.1753 (0.1760)  loss_g2v: 0.0641 (0.0643)  time: 0.1891  data: 0.0946  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17609515
+
+saving checkpoint at epoch:  5
+current best loss:  0.17609515227377415
+current best epoch:  5
+Epoch: [6]  [  0/187]  eta: 0:06:45  lr: 0.0001  samples/s: 907.199  loss: 0.1529 (0.1529)  loss_g1v: 0.1529 (0.1529)  loss_g2v: 0.0514 (0.0514)  time: 2.1707  data: 1.8883  max mem: 24715
+Epoch: [6]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 989.327  loss: 0.1534 (0.1537)  loss_g1v: 0.1534 (0.1537)  loss_g2v: 0.0506 (0.0511)  time: 0.2757  data: 0.0088  max mem: 24715
+Epoch: [6]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 841.060  loss: 0.1531 (0.1537)  loss_g1v: 0.1531 (0.1537)  loss_g2v: 0.0510 (0.0511)  time: 0.2739  data: 0.0004  max mem: 24715
+Epoch: [6]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.538  loss: 0.1529 (0.1536)  loss_g1v: 0.1529 (0.1536)  loss_g2v: 0.0503 (0.0510)  time: 0.2628  data: 0.0004  max mem: 24715
+Epoch: [6] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:08  loss: 0.1717 (0.1717)  loss_g1v: 0.1717 (0.1717)  loss_g2v: 0.0617 (0.0617)  time: 2.8485  data: 2.7585  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1693 (0.1698)  loss_g1v: 0.1693 (0.1698)  loss_g2v: 0.0598 (0.0604)  time: 0.1673  data: 0.0709  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16983930
+
+saving checkpoint at epoch:  6
+current best loss:  0.16983929524819055
+current best epoch:  6
+Epoch: [7]  [  0/187]  eta: 0:10:53  lr: 0.0001  samples/s: 889.699  loss: 0.1503 (0.1503)  loss_g1v: 0.1503 (0.1503)  loss_g2v: 0.0493 (0.0493)  time: 3.4972  data: 3.2092  max mem: 24715
+Epoch: [7]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 893.460  loss: 0.1468 (0.1473)  loss_g1v: 0.1468 (0.1473)  loss_g2v: 0.0476 (0.0477)  time: 0.2716  data: 0.0005  max mem: 24715
+Epoch: [7]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.533  loss: 0.1492 (0.1483)  loss_g1v: 0.1492 (0.1483)  loss_g2v: 0.0488 (0.0483)  time: 0.2908  data: 0.0004  max mem: 24715
+Epoch: [7]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.769  loss: 0.1494 (0.1486)  loss_g1v: 0.1494 (0.1486)  loss_g2v: 0.0484 (0.0484)  time: 0.2749  data: 0.0005  max mem: 24715
+Epoch: [7] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:16  loss: 0.1703 (0.1703)  loss_g1v: 0.1703 (0.1703)  loss_g2v: 0.0599 (0.0599)  time: 3.1692  data: 3.0792  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1700 (0.1705)  loss_g1v: 0.1700 (0.1705)  loss_g2v: 0.0598 (0.0600)  time: 0.1561  data: 0.0566  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17016229
+
+current best loss:  0.16983929524819055
+current best epoch:  6
+Epoch: [8]  [  0/187]  eta: 0:11:27  lr: 0.0001  samples/s: 894.880  loss: 0.1422 (0.1422)  loss_g1v: 0.1422 (0.1422)  loss_g2v: 0.0444 (0.0444)  time: 3.6750  data: 3.3887  max mem: 24715
+Epoch: [8]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.116  loss: 0.1416 (0.1422)  loss_g1v: 0.1416 (0.1422)  loss_g2v: 0.0448 (0.0452)  time: 0.2784  data: 0.0035  max mem: 24715
+Epoch: [8]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.098  loss: 0.1427 (0.1427)  loss_g1v: 0.1427 (0.1427)  loss_g2v: 0.0456 (0.0455)  time: 0.2802  data: 0.0004  max mem: 24715
+Epoch: [8]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.251  loss: 0.1440 (0.1430)  loss_g1v: 0.1440 (0.1430)  loss_g2v: 0.0459 (0.0456)  time: 0.2689  data: 0.0004  max mem: 24715
+Epoch: [8] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:18  loss: 0.1748 (0.1748)  loss_g1v: 0.1748 (0.1748)  loss_g2v: 0.0633 (0.0633)  time: 3.2541  data: 3.1640  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1741 (0.1747)  loss_g1v: 0.1741 (0.1747)  loss_g2v: 0.0636 (0.0637)  time: 0.1360  data: 0.0358  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17490492
+
+current best loss:  0.16983929524819055
+current best epoch:  6
+Epoch: [9]  [  0/187]  eta: 0:08:38  lr: 0.0001  samples/s: 911.689  loss: 0.1392 (0.1392)  loss_g1v: 0.1392 (0.1392)  loss_g2v: 0.0446 (0.0446)  time: 2.7738  data: 2.4928  max mem: 24715
+Epoch: [9]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 991.028  loss: 0.1389 (0.1382)  loss_g1v: 0.1389 (0.1382)  loss_g2v: 0.0432 (0.0432)  time: 0.2793  data: 0.0004  max mem: 24715
+Epoch: [9]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 706.441  loss: 0.1398 (0.1388)  loss_g1v: 0.1398 (0.1388)  loss_g2v: 0.0441 (0.0436)  time: 0.2801  data: 0.0005  max mem: 24715
+Epoch: [9]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 740.882  loss: 0.1392 (0.1391)  loss_g1v: 0.1392 (0.1391)  loss_g2v: 0.0438 (0.0437)  time: 0.2791  data: 0.0005  max mem: 24715
+Epoch: [9] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:09  loss: 0.1640 (0.1640)  loss_g1v: 0.1640 (0.1640)  loss_g2v: 0.0589 (0.0589)  time: 2.8951  data: 2.8050  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1672 (0.1668)  loss_g1v: 0.1672 (0.1668)  loss_g2v: 0.0598 (0.0599)  time: 0.1778  data: 0.0796  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16688901
+
+saving checkpoint at epoch:  9
+current best loss:  0.16688901372253895
+current best epoch:  9
+Epoch: [10]  [  0/187]  eta: 0:08:37  lr: 0.0001  samples/s: 892.240  loss: 0.1325 (0.1325)  loss_g1v: 0.1325 (0.1325)  loss_g2v: 0.0406 (0.0406)  time: 2.7686  data: 2.4814  max mem: 24715
+Epoch: [10]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 988.031  loss: 0.1352 (0.1350)  loss_g1v: 0.1352 (0.1350)  loss_g2v: 0.0419 (0.0416)  time: 0.2810  data: 0.0006  max mem: 24715
+Epoch: [10]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.236  loss: 0.1349 (0.1348)  loss_g1v: 0.1349 (0.1348)  loss_g2v: 0.0419 (0.0417)  time: 0.2696  data: 0.0005  max mem: 24715
+Epoch: [10]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 942.563  loss: 0.1355 (0.1352)  loss_g1v: 0.1355 (0.1352)  loss_g2v: 0.0421 (0.0418)  time: 0.2703  data: 0.0005  max mem: 24715
+Epoch: [10] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:29  loss: 0.1697 (0.1697)  loss_g1v: 0.1697 (0.1697)  loss_g2v: 0.0613 (0.0613)  time: 3.7135  data: 3.6235  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1704 (0.1703)  loss_g1v: 0.1704 (0.1703)  loss_g2v: 0.0615 (0.0616)  time: 0.1435  data: 0.0499  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17023002
+
+current best loss:  0.16688901372253895
+current best epoch:  9
+Epoch: [11]  [  0/187]  eta: 0:11:34  lr: 0.0001  samples/s: 723.152  loss: 0.1298 (0.1298)  loss_g1v: 0.1298 (0.1298)  loss_g2v: 0.0391 (0.0391)  time: 3.7148  data: 3.3606  max mem: 24715
+Epoch: [11]  [ 50/187]  eta: 0:00:50  lr: 0.0001  samples/s: 989.508  loss: 0.1297 (0.1301)  loss_g1v: 0.1297 (0.1301)  loss_g2v: 0.0394 (0.0393)  time: 0.2875  data: 0.0005  max mem: 24715
+Epoch: [11]  [100/187]  eta: 0:00:28  lr: 0.0001  samples/s: 801.419  loss: 0.1305 (0.1304)  loss_g1v: 0.1305 (0.1304)  loss_g2v: 0.0398 (0.0396)  time: 0.2767  data: 0.0006  max mem: 24715
+Epoch: [11]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 984.072  loss: 0.1305 (0.1307)  loss_g1v: 0.1305 (0.1307)  loss_g2v: 0.0399 (0.0397)  time: 0.2774  data: 0.0006  max mem: 24715
+Epoch: [11] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:47  loss: 0.1683 (0.1683)  loss_g1v: 0.1683 (0.1683)  loss_g2v: 0.0601 (0.0601)  time: 4.4947  data: 4.4045  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1685 (0.1684)  loss_g1v: 0.1685 (0.1684)  loss_g2v: 0.0615 (0.0612)  time: 0.1126  data: 0.0175  max mem: 24715
+Test: Total time: 0:00:07
+ * Loss 0.16821009
+
+current best loss:  0.16688901372253895
+current best epoch:  9
+Epoch: [12]  [  0/187]  eta: 0:09:06  lr: 0.0001  samples/s: 909.734  loss: 0.1283 (0.1283)  loss_g1v: 0.1283 (0.1283)  loss_g2v: 0.0387 (0.0387)  time: 2.9238  data: 2.6422  max mem: 24715
+Epoch: [12]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 952.223  loss: 0.1283 (0.1283)  loss_g1v: 0.1283 (0.1283)  loss_g2v: 0.0383 (0.0384)  time: 0.2733  data: 0.0005  max mem: 24715
+Epoch: [12]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 777.237  loss: 0.1265 (0.1277)  loss_g1v: 0.1265 (0.1277)  loss_g2v: 0.0375 (0.0382)  time: 0.2768  data: 0.0004  max mem: 24715
+Epoch: [12]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 984.423  loss: 0.1281 (0.1280)  loss_g1v: 0.1281 (0.1280)  loss_g2v: 0.0385 (0.0384)  time: 0.2734  data: 0.0005  max mem: 24715
+Epoch: [12] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:17  loss: 0.1778 (0.1778)  loss_g1v: 0.1778 (0.1778)  loss_g2v: 0.0636 (0.0636)  time: 3.2382  data: 3.1482  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1761 (0.1763)  loss_g1v: 0.1761 (0.1763)  loss_g2v: 0.0637 (0.0635)  time: 0.1463  data: 0.0562  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17610207
+
+current best loss:  0.16688901372253895
+current best epoch:  9
+Epoch: [13]  [  0/187]  eta: 0:11:40  lr: 0.0001  samples/s: 881.640  loss: 0.1234 (0.1234)  loss_g1v: 0.1234 (0.1234)  loss_g2v: 0.0366 (0.0366)  time: 3.7433  data: 3.4527  max mem: 24715
+Epoch: [13]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 987.825  loss: 0.1249 (0.1243)  loss_g1v: 0.1249 (0.1243)  loss_g2v: 0.0370 (0.0367)  time: 0.2826  data: 0.0005  max mem: 24715
+Epoch: [13]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 987.114  loss: 0.1243 (0.1243)  loss_g1v: 0.1243 (0.1243)  loss_g2v: 0.0365 (0.0367)  time: 0.2761  data: 0.0005  max mem: 24715
+Epoch: [13]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 985.226  loss: 0.1250 (0.1246)  loss_g1v: 0.1250 (0.1246)  loss_g2v: 0.0371 (0.0369)  time: 0.2797  data: 0.0005  max mem: 24715
+Epoch: [13] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:02  loss: 0.1624 (0.1624)  loss_g1v: 0.1624 (0.1624)  loss_g2v: 0.0564 (0.0564)  time: 2.6114  data: 2.5213  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1668 (0.1671)  loss_g1v: 0.1668 (0.1671)  loss_g2v: 0.0599 (0.0600)  time: 0.1941  data: 0.0979  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16700135
+
+current best loss:  0.16688901372253895
+current best epoch:  9
+Epoch: [14]  [  0/187]  eta: 0:09:14  lr: 0.0001  samples/s: 903.428  loss: 0.1220 (0.1220)  loss_g1v: 0.1220 (0.1220)  loss_g2v: 0.0355 (0.0355)  time: 2.9644  data: 2.6807  max mem: 24715
+Epoch: [14]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 794.938  loss: 0.1213 (0.1217)  loss_g1v: 0.1213 (0.1217)  loss_g2v: 0.0354 (0.0356)  time: 0.2886  data: 0.0004  max mem: 24715
+Epoch: [14]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 986.895  loss: 0.1221 (0.1217)  loss_g1v: 0.1221 (0.1217)  loss_g2v: 0.0354 (0.0356)  time: 0.2713  data: 0.0006  max mem: 24715
+Epoch: [14]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 988.021  loss: 0.1224 (0.1220)  loss_g1v: 0.1224 (0.1220)  loss_g2v: 0.0358 (0.0357)  time: 0.2780  data: 0.0005  max mem: 24715
+Epoch: [14] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:11  loss: 0.1756 (0.1756)  loss_g1v: 0.1756 (0.1756)  loss_g2v: 0.0647 (0.0647)  time: 2.9659  data: 2.8759  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1764 (0.1770)  loss_g1v: 0.1764 (0.1770)  loss_g2v: 0.0664 (0.0665)  time: 0.1645  data: 0.0686  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17671465
+
+current best loss:  0.16688901372253895
+current best epoch:  9
+Epoch: [15]  [  0/187]  eta: 0:08:35  lr: 0.0001  samples/s: 878.875  loss: 0.1210 (0.1210)  loss_g1v: 0.1210 (0.1210)  loss_g2v: 0.0354 (0.0354)  time: 2.7552  data: 2.4637  max mem: 24715
+Epoch: [15]  [ 50/187]  eta: 0:00:50  lr: 0.0001  samples/s: 854.245  loss: 0.1176 (0.1187)  loss_g1v: 0.1176 (0.1187)  loss_g2v: 0.0337 (0.0343)  time: 0.2936  data: 0.0055  max mem: 24715
+Epoch: [15]  [100/187]  eta: 0:00:28  lr: 0.0001  samples/s: 988.114  loss: 0.1190 (0.1190)  loss_g1v: 0.1190 (0.1190)  loss_g2v: 0.0346 (0.0343)  time: 0.2820  data: 0.0008  max mem: 24715
+Epoch: [15]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 819.943  loss: 0.1196 (0.1193)  loss_g1v: 0.1196 (0.1193)  loss_g2v: 0.0347 (0.0345)  time: 0.2845  data: 0.0005  max mem: 24715
+Epoch: [15] Total time: 0:00:57
+Test:  [ 0/24]  eta: 0:01:24  loss: 0.1666 (0.1666)  loss_g1v: 0.1666 (0.1666)  loss_g2v: 0.0610 (0.0610)  time: 3.5327  data: 3.4425  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1645 (0.1650)  loss_g1v: 0.1645 (0.1650)  loss_g2v: 0.0597 (0.0600)  time: 0.1714  data: 0.0690  max mem: 24715
+Test: Total time: 0:00:07
+ * Loss 0.16505940
+
+saving checkpoint at epoch:  15
+current best loss:  0.16505940134326616
+current best epoch:  15
+Epoch: [16]  [  0/187]  eta: 0:11:36  lr: 0.0001  samples/s: 873.961  loss: 0.1136 (0.1136)  loss_g1v: 0.1136 (0.1136)  loss_g2v: 0.0323 (0.0323)  time: 3.7226  data: 3.4295  max mem: 24715
+Epoch: [16]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 990.547  loss: 0.1156 (0.1164)  loss_g1v: 0.1156 (0.1164)  loss_g2v: 0.0327 (0.0331)  time: 0.2775  data: 0.0005  max mem: 24715
+Epoch: [16]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.510  loss: 0.1161 (0.1162)  loss_g1v: 0.1161 (0.1162)  loss_g2v: 0.0333 (0.0331)  time: 0.2710  data: 0.0005  max mem: 24715
+Epoch: [16]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 866.958  loss: 0.1177 (0.1167)  loss_g1v: 0.1177 (0.1167)  loss_g2v: 0.0338 (0.0334)  time: 0.2746  data: 0.0007  max mem: 24715
+Epoch: [16] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:48  loss: 0.1671 (0.1671)  loss_g1v: 0.1671 (0.1671)  loss_g2v: 0.0618 (0.0618)  time: 2.0221  data: 1.9314  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1638 (0.1640)  loss_g1v: 0.1638 (0.1640)  loss_g2v: 0.0599 (0.0600)  time: 0.2133  data: 0.1143  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16388716
+
+saving checkpoint at epoch:  16
+current best loss:  0.16388716424504915
+current best epoch:  16
+Epoch: [17]  [  0/187]  eta: 0:12:10  lr: 0.0001  samples/s: 903.726  loss: 0.1133 (0.1133)  loss_g1v: 0.1133 (0.1133)  loss_g2v: 0.0323 (0.0323)  time: 3.9049  data: 3.6215  max mem: 24715
+Epoch: [17]  [ 50/187]  eta: 0:00:49  lr: 0.0001  samples/s: 984.236  loss: 0.1155 (0.1145)  loss_g1v: 0.1155 (0.1145)  loss_g2v: 0.0329 (0.0323)  time: 0.2897  data: 0.0006  max mem: 24715
+Epoch: [17]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 815.396  loss: 0.1145 (0.1145)  loss_g1v: 0.1145 (0.1145)  loss_g2v: 0.0324 (0.0324)  time: 0.2793  data: 0.0005  max mem: 24715
+Epoch: [17]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 984.466  loss: 0.1154 (0.1148)  loss_g1v: 0.1154 (0.1148)  loss_g2v: 0.0331 (0.0326)  time: 0.2787  data: 0.0006  max mem: 24715
+Epoch: [17] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:10  loss: 0.1731 (0.1731)  loss_g1v: 0.1731 (0.1731)  loss_g2v: 0.0649 (0.0649)  time: 2.9249  data: 2.8336  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1705 (0.1706)  loss_g1v: 0.1705 (0.1706)  loss_g2v: 0.0632 (0.0634)  time: 0.1679  data: 0.0675  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17027687
+
+current best loss:  0.16388716424504915
+current best epoch:  16
+Epoch: [18]  [  0/187]  eta: 0:08:43  lr: 0.0001  samples/s: 900.700  loss: 0.1116 (0.1116)  loss_g1v: 0.1116 (0.1116)  loss_g2v: 0.0314 (0.0314)  time: 2.7994  data: 2.5149  max mem: 24715
+Epoch: [18]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.125  loss: 0.1135 (0.1133)  loss_g1v: 0.1135 (0.1133)  loss_g2v: 0.0317 (0.0318)  time: 0.2772  data: 0.0005  max mem: 24715
+Epoch: [18]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.489  loss: 0.1125 (0.1132)  loss_g1v: 0.1125 (0.1132)  loss_g2v: 0.0314 (0.0318)  time: 0.2778  data: 0.0005  max mem: 24715
+Epoch: [18]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 840.076  loss: 0.1133 (0.1131)  loss_g1v: 0.1133 (0.1131)  loss_g2v: 0.0320 (0.0318)  time: 0.2754  data: 0.0005  max mem: 24715
+Epoch: [18] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:14  loss: 0.1638 (0.1638)  loss_g1v: 0.1638 (0.1638)  loss_g2v: 0.0595 (0.0595)  time: 3.0905  data: 3.0004  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1625 (0.1631)  loss_g1v: 0.1625 (0.1631)  loss_g2v: 0.0583 (0.0583)  time: 0.1621  data: 0.0661  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16321792
+
+saving checkpoint at epoch:  18
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [19]  [  0/187]  eta: 0:11:42  lr: 0.0001  samples/s: 903.417  loss: 0.1088 (0.1088)  loss_g1v: 0.1088 (0.1088)  loss_g2v: 0.0302 (0.0302)  time: 3.7552  data: 3.4716  max mem: 24715
+Epoch: [19]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 989.213  loss: 0.1110 (0.1101)  loss_g1v: 0.1110 (0.1101)  loss_g2v: 0.0309 (0.0306)  time: 0.2762  data: 0.0037  max mem: 24715
+Epoch: [19]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 987.530  loss: 0.1094 (0.1100)  loss_g1v: 0.1094 (0.1100)  loss_g2v: 0.0304 (0.0305)  time: 0.2816  data: 0.0005  max mem: 24715
+Epoch: [19]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 754.022  loss: 0.1104 (0.1101)  loss_g1v: 0.1104 (0.1101)  loss_g2v: 0.0309 (0.0306)  time: 0.2747  data: 0.0005  max mem: 24715
+Epoch: [19] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:05  loss: 0.1669 (0.1669)  loss_g1v: 0.1669 (0.1669)  loss_g2v: 0.0601 (0.0601)  time: 2.7424  data: 2.6523  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1647 (0.1652)  loss_g1v: 0.1647 (0.1652)  loss_g2v: 0.0587 (0.0592)  time: 0.1761  data: 0.0739  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16515855
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [20]  [  0/187]  eta: 0:06:55  lr: 0.0001  samples/s: 907.494  loss: 0.1061 (0.1061)  loss_g1v: 0.1061 (0.1061)  loss_g2v: 0.0289 (0.0289)  time: 2.2219  data: 1.9396  max mem: 24715
+Epoch: [20]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 968.387  loss: 0.1073 (0.1078)  loss_g1v: 0.1073 (0.1078)  loss_g2v: 0.0295 (0.0297)  time: 0.2835  data: 0.0005  max mem: 24715
+Epoch: [20]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.849  loss: 0.1081 (0.1079)  loss_g1v: 0.1081 (0.1079)  loss_g2v: 0.0296 (0.0296)  time: 0.2753  data: 0.0004  max mem: 24715
+Epoch: [20]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 987.671  loss: 0.1095 (0.1084)  loss_g1v: 0.1095 (0.1084)  loss_g2v: 0.0301 (0.0298)  time: 0.2677  data: 0.0004  max mem: 24715
+Epoch: [20] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:38  loss: 0.1657 (0.1657)  loss_g1v: 0.1657 (0.1657)  loss_g2v: 0.0606 (0.0606)  time: 4.1069  data: 4.0171  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1654 (0.1656)  loss_g1v: 0.1654 (0.1656)  loss_g2v: 0.0607 (0.0607)  time: 0.0982  data: 0.0032  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16560730
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [21]  [  0/187]  eta: 0:13:15  lr: 0.0001  samples/s: 723.746  loss: 0.1076 (0.1076)  loss_g1v: 0.1076 (0.1076)  loss_g2v: 0.0295 (0.0295)  time: 4.2528  data: 3.8989  max mem: 24715
+Epoch: [21]  [ 50/187]  eta: 0:00:49  lr: 0.0001  samples/s: 991.320  loss: 0.1067 (0.1071)  loss_g1v: 0.1067 (0.1071)  loss_g2v: 0.0290 (0.0293)  time: 0.2797  data: 0.0005  max mem: 24715
+Epoch: [21]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 989.373  loss: 0.1068 (0.1071)  loss_g1v: 0.1068 (0.1071)  loss_g2v: 0.0290 (0.0292)  time: 0.2726  data: 0.0005  max mem: 24715
+Epoch: [21]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.424  loss: 0.1078 (0.1071)  loss_g1v: 0.1078 (0.1071)  loss_g2v: 0.0297 (0.0293)  time: 0.2802  data: 0.0004  max mem: 24715
+Epoch: [21] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:26  loss: 0.1684 (0.1684)  loss_g1v: 0.1684 (0.1684)  loss_g2v: 0.0637 (0.0637)  time: 3.6048  data: 3.5148  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1641 (0.1645)  loss_g1v: 0.1641 (0.1645)  loss_g2v: 0.0605 (0.0608)  time: 0.1432  data: 0.0486  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16436832
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [22]  [  0/187]  eta: 0:10:48  lr: 0.0001  samples/s: 927.272  loss: 0.1018 (0.1018)  loss_g1v: 0.1018 (0.1018)  loss_g2v: 0.0269 (0.0269)  time: 3.4663  data: 3.1900  max mem: 24715
+Epoch: [22]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 991.419  loss: 0.1045 (0.1051)  loss_g1v: 0.1045 (0.1051)  loss_g2v: 0.0283 (0.0285)  time: 0.2902  data: 0.0004  max mem: 24715
+Epoch: [22]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.462  loss: 0.1054 (0.1051)  loss_g1v: 0.1054 (0.1051)  loss_g2v: 0.0286 (0.0284)  time: 0.2865  data: 0.0003  max mem: 24715
+Epoch: [22]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.013  loss: 0.1055 (0.1052)  loss_g1v: 0.1055 (0.1052)  loss_g2v: 0.0289 (0.0286)  time: 0.2752  data: 0.0004  max mem: 24715
+Epoch: [22] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:00:57  loss: 0.1691 (0.1691)  loss_g1v: 0.1691 (0.1691)  loss_g2v: 0.0654 (0.0654)  time: 2.3801  data: 2.2904  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1683 (0.1686)  loss_g1v: 0.1683 (0.1686)  loss_g2v: 0.0636 (0.0636)  time: 0.1791  data: 0.0834  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16837386
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [23]  [  0/187]  eta: 0:12:34  lr: 0.0001  samples/s: 778.085  loss: 0.1074 (0.1074)  loss_g1v: 0.1074 (0.1074)  loss_g2v: 0.0290 (0.0290)  time: 4.0340  data: 3.7048  max mem: 24715
+Epoch: [23]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 986.780  loss: 0.1025 (0.1029)  loss_g1v: 0.1025 (0.1029)  loss_g2v: 0.0275 (0.0277)  time: 0.2729  data: 0.0005  max mem: 24715
+Epoch: [23]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 985.443  loss: 0.1027 (0.1033)  loss_g1v: 0.1027 (0.1033)  loss_g2v: 0.0276 (0.0278)  time: 0.2818  data: 0.0005  max mem: 24715
+Epoch: [23]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.165  loss: 0.1033 (0.1033)  loss_g1v: 0.1033 (0.1033)  loss_g2v: 0.0279 (0.0278)  time: 0.2835  data: 0.0005  max mem: 24715
+Epoch: [23] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1647 (0.1647)  loss_g1v: 0.1647 (0.1647)  loss_g2v: 0.0600 (0.0600)  time: 2.1682  data: 2.0783  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1667 (0.1672)  loss_g1v: 0.1667 (0.1672)  loss_g2v: 0.0616 (0.0620)  time: 0.2064  data: 0.1066  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16695561
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [24]  [  0/187]  eta: 0:12:41  lr: 0.0001  samples/s: 893.857  loss: 0.1006 (0.1006)  loss_g1v: 0.1006 (0.1006)  loss_g2v: 0.0264 (0.0264)  time: 4.0731  data: 3.7865  max mem: 24715
+Epoch: [24]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 990.959  loss: 0.1011 (0.1017)  loss_g1v: 0.1011 (0.1017)  loss_g2v: 0.0272 (0.0272)  time: 0.2827  data: 0.0004  max mem: 24715
+Epoch: [24]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 823.046  loss: 0.1021 (0.1017)  loss_g1v: 0.1021 (0.1017)  loss_g2v: 0.0274 (0.0272)  time: 0.2866  data: 0.0004  max mem: 24715
+Epoch: [24]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 988.598  loss: 0.1025 (0.1021)  loss_g1v: 0.1025 (0.1021)  loss_g2v: 0.0274 (0.0273)  time: 0.2900  data: 0.0005  max mem: 24715
+Epoch: [24] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:32  loss: 0.1639 (0.1639)  loss_g1v: 0.1639 (0.1639)  loss_g2v: 0.0611 (0.0611)  time: 3.8739  data: 3.7814  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1631 (0.1636)  loss_g1v: 0.1631 (0.1636)  loss_g2v: 0.0603 (0.0603)  time: 0.1237  data: 0.0242  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16327225
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [25]  [  0/187]  eta: 0:10:05  lr: 0.0001  samples/s: 895.807  loss: 0.0986 (0.0986)  loss_g1v: 0.0986 (0.0986)  loss_g2v: 0.0257 (0.0257)  time: 3.2373  data: 2.9512  max mem: 24715
+Epoch: [25]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 973.601  loss: 0.0995 (0.0995)  loss_g1v: 0.0995 (0.0995)  loss_g2v: 0.0261 (0.0263)  time: 0.2805  data: 0.0004  max mem: 24715
+Epoch: [25]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 839.058  loss: 0.1000 (0.0999)  loss_g1v: 0.1000 (0.0999)  loss_g2v: 0.0264 (0.0264)  time: 0.2728  data: 0.0004  max mem: 24715
+Epoch: [25]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 806.591  loss: 0.1004 (0.1002)  loss_g1v: 0.1004 (0.1002)  loss_g2v: 0.0267 (0.0266)  time: 0.2895  data: 0.0004  max mem: 24715
+Epoch: [25] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:56  loss: 0.1690 (0.1690)  loss_g1v: 0.1690 (0.1690)  loss_g2v: 0.0638 (0.0638)  time: 2.3727  data: 2.2825  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1682 (0.1683)  loss_g1v: 0.1682 (0.1683)  loss_g2v: 0.0627 (0.0630)  time: 0.1852  data: 0.0893  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16782416
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [26]  [  0/187]  eta: 0:09:35  lr: 0.0001  samples/s: 793.253  loss: 0.0988 (0.0988)  loss_g1v: 0.0988 (0.0988)  loss_g2v: 0.0261 (0.0261)  time: 3.0772  data: 2.7542  max mem: 24715
+Epoch: [26]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 988.503  loss: 0.0992 (0.0991)  loss_g1v: 0.0992 (0.0991)  loss_g2v: 0.0261 (0.0261)  time: 0.2813  data: 0.0006  max mem: 24715
+Epoch: [26]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 989.031  loss: 0.0997 (0.0992)  loss_g1v: 0.0997 (0.0992)  loss_g2v: 0.0263 (0.0262)  time: 0.2833  data: 0.0005  max mem: 24715
+Epoch: [26]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 853.039  loss: 0.0998 (0.0995)  loss_g1v: 0.0998 (0.0995)  loss_g2v: 0.0266 (0.0263)  time: 0.2808  data: 0.0005  max mem: 24715
+Epoch: [26] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:06  loss: 0.1625 (0.1625)  loss_g1v: 0.1625 (0.1625)  loss_g2v: 0.0572 (0.0572)  time: 2.7732  data: 2.6833  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1642 (0.1639)  loss_g1v: 0.1642 (0.1639)  loss_g2v: 0.0589 (0.0592)  time: 0.1707  data: 0.0750  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16361290
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [27]  [  0/187]  eta: 0:11:23  lr: 0.0001  samples/s: 880.422  loss: 0.0959 (0.0959)  loss_g1v: 0.0959 (0.0959)  loss_g2v: 0.0248 (0.0248)  time: 3.6530  data: 3.3621  max mem: 24715
+Epoch: [27]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.997  loss: 0.0971 (0.0975)  loss_g1v: 0.0971 (0.0975)  loss_g2v: 0.0254 (0.0255)  time: 0.2710  data: 0.0004  max mem: 24715
+Epoch: [27]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 912.067  loss: 0.0990 (0.0982)  loss_g1v: 0.0990 (0.0982)  loss_g2v: 0.0263 (0.0258)  time: 0.2699  data: 0.0004  max mem: 24715
+Epoch: [27]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.309  loss: 0.0986 (0.0983)  loss_g1v: 0.0986 (0.0983)  loss_g2v: 0.0261 (0.0259)  time: 0.2845  data: 0.0005  max mem: 24715
+Epoch: [27] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:48  loss: 0.1643 (0.1643)  loss_g1v: 0.1643 (0.1643)  loss_g2v: 0.0598 (0.0598)  time: 2.0127  data: 1.9226  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1640 (0.1642)  loss_g1v: 0.1640 (0.1642)  loss_g2v: 0.0597 (0.0599)  time: 0.2179  data: 0.1247  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16407642
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [28]  [  0/187]  eta: 0:10:16  lr: 0.0001  samples/s: 855.316  loss: 0.0945 (0.0945)  loss_g1v: 0.0945 (0.0945)  loss_g2v: 0.0239 (0.0239)  time: 3.2978  data: 2.9982  max mem: 24715
+Epoch: [28]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 991.844  loss: 0.0956 (0.0961)  loss_g1v: 0.0956 (0.0961)  loss_g2v: 0.0250 (0.0250)  time: 0.2747  data: 0.0005  max mem: 24715
+Epoch: [28]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.087  loss: 0.0961 (0.0960)  loss_g1v: 0.0961 (0.0960)  loss_g2v: 0.0253 (0.0251)  time: 0.2798  data: 0.0005  max mem: 24715
+Epoch: [28]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 838.287  loss: 0.0962 (0.0962)  loss_g1v: 0.0962 (0.0962)  loss_g2v: 0.0251 (0.0251)  time: 0.2744  data: 0.0005  max mem: 24715
+Epoch: [28] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:02  loss: 0.1630 (0.1630)  loss_g1v: 0.1630 (0.1630)  loss_g2v: 0.0578 (0.0578)  time: 2.6136  data: 2.5235  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1650 (0.1648)  loss_g1v: 0.1650 (0.1648)  loss_g2v: 0.0589 (0.0591)  time: 0.1654  data: 0.0700  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16445637
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [29]  [  0/187]  eta: 0:08:46  lr: 0.0001  samples/s: 914.938  loss: 0.0963 (0.0963)  loss_g1v: 0.0963 (0.0963)  loss_g2v: 0.0247 (0.0247)  time: 2.8152  data: 2.5352  max mem: 24715
+Epoch: [29]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 841.881  loss: 0.0956 (0.0956)  loss_g1v: 0.0956 (0.0956)  loss_g2v: 0.0247 (0.0249)  time: 0.2837  data: 0.0004  max mem: 24715
+Epoch: [29]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 764.176  loss: 0.0948 (0.0954)  loss_g1v: 0.0948 (0.0954)  loss_g2v: 0.0246 (0.0248)  time: 0.2665  data: 0.0004  max mem: 24715
+Epoch: [29]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.956  loss: 0.0958 (0.0955)  loss_g1v: 0.0958 (0.0955)  loss_g2v: 0.0248 (0.0248)  time: 0.2711  data: 0.0004  max mem: 24715
+Epoch: [29] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:25  loss: 0.1681 (0.1681)  loss_g1v: 0.1681 (0.1681)  loss_g2v: 0.0631 (0.0631)  time: 3.5467  data: 3.4567  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1645 (0.1648)  loss_g1v: 0.1645 (0.1648)  loss_g2v: 0.0611 (0.0611)  time: 0.1306  data: 0.0336  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16461473
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [30]  [  0/187]  eta: 0:10:17  lr: 0.0001  samples/s: 846.521  loss: 0.0935 (0.0935)  loss_g1v: 0.0935 (0.0935)  loss_g2v: 0.0239 (0.0239)  time: 3.3030  data: 3.0004  max mem: 24715
+Epoch: [30]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.450  loss: 0.0941 (0.0944)  loss_g1v: 0.0941 (0.0944)  loss_g2v: 0.0243 (0.0244)  time: 0.2847  data: 0.0004  max mem: 24715
+Epoch: [30]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 989.153  loss: 0.0948 (0.0945)  loss_g1v: 0.0948 (0.0945)  loss_g2v: 0.0244 (0.0244)  time: 0.2876  data: 0.0004  max mem: 24715
+Epoch: [30]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.720  loss: 0.0953 (0.0946)  loss_g1v: 0.0953 (0.0946)  loss_g2v: 0.0248 (0.0245)  time: 0.2819  data: 0.0004  max mem: 24715
+Epoch: [30] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:26  loss: 0.1672 (0.1672)  loss_g1v: 0.1672 (0.1672)  loss_g2v: 0.0622 (0.0622)  time: 3.5849  data: 3.4949  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1726 (0.1717)  loss_g1v: 0.1726 (0.1717)  loss_g2v: 0.0652 (0.0648)  time: 0.1368  data: 0.0405  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17156798
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [31]  [  0/187]  eta: 0:11:56  lr: 0.0001  samples/s: 789.985  loss: 0.0934 (0.0934)  loss_g1v: 0.0934 (0.0934)  loss_g2v: 0.0234 (0.0234)  time: 3.8321  data: 3.5080  max mem: 24715
+Epoch: [31]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 991.427  loss: 0.0928 (0.0932)  loss_g1v: 0.0928 (0.0932)  loss_g2v: 0.0240 (0.0239)  time: 0.2881  data: 0.0004  max mem: 24715
+Epoch: [31]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.741  loss: 0.0939 (0.0936)  loss_g1v: 0.0939 (0.0936)  loss_g2v: 0.0242 (0.0240)  time: 0.2714  data: 0.0004  max mem: 24715
+Epoch: [31]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 872.514  loss: 0.0934 (0.0937)  loss_g1v: 0.0934 (0.0937)  loss_g2v: 0.0243 (0.0241)  time: 0.2859  data: 0.0004  max mem: 24715
+Epoch: [31] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:13  loss: 0.1659 (0.1659)  loss_g1v: 0.1659 (0.1659)  loss_g2v: 0.0593 (0.0593)  time: 3.0797  data: 2.9897  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1634 (0.1637)  loss_g1v: 0.1634 (0.1637)  loss_g2v: 0.0597 (0.0593)  time: 0.1543  data: 0.0596  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16358228
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [32]  [  0/187]  eta: 0:07:58  lr: 0.0001  samples/s: 894.842  loss: 0.0935 (0.0935)  loss_g1v: 0.0935 (0.0935)  loss_g2v: 0.0238 (0.0238)  time: 2.5588  data: 2.2726  max mem: 24715
+Epoch: [32]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 989.825  loss: 0.0917 (0.0919)  loss_g1v: 0.0917 (0.0919)  loss_g2v: 0.0234 (0.0234)  time: 0.2764  data: 0.0005  max mem: 24715
+Epoch: [32]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 988.616  loss: 0.0938 (0.0924)  loss_g1v: 0.0938 (0.0924)  loss_g2v: 0.0240 (0.0236)  time: 0.2727  data: 0.0036  max mem: 24715
+Epoch: [32]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.483  loss: 0.0935 (0.0928)  loss_g1v: 0.0935 (0.0928)  loss_g2v: 0.0242 (0.0238)  time: 0.2782  data: 0.0005  max mem: 24715
+Epoch: [32] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:14  loss: 0.1659 (0.1659)  loss_g1v: 0.1659 (0.1659)  loss_g2v: 0.0616 (0.0616)  time: 3.1005  data: 3.0106  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1652 (0.1650)  loss_g1v: 0.1652 (0.1650)  loss_g2v: 0.0605 (0.0604)  time: 0.1634  data: 0.0690  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16498149
+
+current best loss:  0.1632179164638122
+current best epoch:  18
+Epoch: [33]  [  0/187]  eta: 0:12:04  lr: 0.0001  samples/s: 910.701  loss: 0.0908 (0.0908)  loss_g1v: 0.0908 (0.0908)  loss_g2v: 0.0234 (0.0234)  time: 3.8717  data: 3.5904  max mem: 24715
+Epoch: [33]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 884.873  loss: 0.0906 (0.0910)  loss_g1v: 0.0906 (0.0910)  loss_g2v: 0.0229 (0.0231)  time: 0.2687  data: 0.0004  max mem: 24715
+Epoch: [33]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.014  loss: 0.0911 (0.0908)  loss_g1v: 0.0911 (0.0908)  loss_g2v: 0.0232 (0.0231)  time: 0.2868  data: 0.0004  max mem: 24715
+Epoch: [33]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 933.855  loss: 0.0916 (0.0914)  loss_g1v: 0.0916 (0.0914)  loss_g2v: 0.0235 (0.0233)  time: 0.2760  data: 0.0004  max mem: 24715
+Epoch: [33] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:04  loss: 0.1614 (0.1614)  loss_g1v: 0.1614 (0.1614)  loss_g2v: 0.0587 (0.0587)  time: 2.6717  data: 2.5817  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1617 (0.1616)  loss_g1v: 0.1617 (0.1616)  loss_g2v: 0.0590 (0.0589)  time: 0.1615  data: 0.0690  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16164938
+
+saving checkpoint at epoch:  33
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [34]  [  0/187]  eta: 0:09:57  lr: 0.0001  samples/s: 925.806  loss: 0.0911 (0.0911)  loss_g1v: 0.0911 (0.0911)  loss_g2v: 0.0233 (0.0233)  time: 3.1955  data: 2.9187  max mem: 24715
+Epoch: [34]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.695  loss: 0.0901 (0.0905)  loss_g1v: 0.0901 (0.0905)  loss_g2v: 0.0226 (0.0229)  time: 0.2825  data: 0.0005  max mem: 24715
+Epoch: [34]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.985  loss: 0.0905 (0.0908)  loss_g1v: 0.0905 (0.0908)  loss_g2v: 0.0229 (0.0231)  time: 0.2897  data: 0.0005  max mem: 24715
+Epoch: [34]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 844.292  loss: 0.0907 (0.0907)  loss_g1v: 0.0907 (0.0907)  loss_g2v: 0.0229 (0.0230)  time: 0.2707  data: 0.0005  max mem: 24715
+Epoch: [34] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:25  loss: 0.1734 (0.1734)  loss_g1v: 0.1734 (0.1734)  loss_g2v: 0.0649 (0.0649)  time: 3.5640  data: 3.4741  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1699 (0.1700)  loss_g1v: 0.1699 (0.1700)  loss_g2v: 0.0628 (0.0629)  time: 0.1319  data: 0.0352  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17055047
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [35]  [  0/187]  eta: 0:12:29  lr: 0.0001  samples/s: 686.688  loss: 0.0873 (0.0873)  loss_g1v: 0.0873 (0.0873)  loss_g2v: 0.0221 (0.0221)  time: 4.0070  data: 3.6341  max mem: 24715
+Epoch: [35]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 967.544  loss: 0.0907 (0.0895)  loss_g1v: 0.0907 (0.0895)  loss_g2v: 0.0230 (0.0225)  time: 0.2813  data: 0.0005  max mem: 24715
+Epoch: [35]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 989.159  loss: 0.0908 (0.0899)  loss_g1v: 0.0908 (0.0899)  loss_g2v: 0.0233 (0.0227)  time: 0.2817  data: 0.0005  max mem: 24715
+Epoch: [35]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.020  loss: 0.0901 (0.0900)  loss_g1v: 0.0901 (0.0900)  loss_g2v: 0.0229 (0.0228)  time: 0.2875  data: 0.0005  max mem: 24715
+Epoch: [35] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:03  loss: 0.1650 (0.1650)  loss_g1v: 0.1650 (0.1650)  loss_g2v: 0.0603 (0.0603)  time: 2.6441  data: 2.5517  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1666 (0.1669)  loss_g1v: 0.1666 (0.1669)  loss_g2v: 0.0616 (0.0612)  time: 0.1839  data: 0.0907  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16695279
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [36]  [  0/187]  eta: 0:08:18  lr: 0.0001  samples/s: 935.567  loss: 0.0882 (0.0882)  loss_g1v: 0.0882 (0.0882)  loss_g2v: 0.0220 (0.0220)  time: 2.6669  data: 2.3930  max mem: 24715
+Epoch: [36]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 722.241  loss: 0.0888 (0.0886)  loss_g1v: 0.0888 (0.0886)  loss_g2v: 0.0224 (0.0222)  time: 0.2839  data: 0.0004  max mem: 24715
+Epoch: [36]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.359  loss: 0.0887 (0.0889)  loss_g1v: 0.0887 (0.0889)  loss_g2v: 0.0224 (0.0223)  time: 0.2734  data: 0.0005  max mem: 24715
+Epoch: [36]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 768.902  loss: 0.0893 (0.0892)  loss_g1v: 0.0893 (0.0892)  loss_g2v: 0.0226 (0.0225)  time: 0.2803  data: 0.0004  max mem: 24715
+Epoch: [36] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:06  loss: 0.1652 (0.1652)  loss_g1v: 0.1652 (0.1652)  loss_g2v: 0.0600 (0.0600)  time: 2.7745  data: 2.6846  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1652 (0.1655)  loss_g1v: 0.1652 (0.1655)  loss_g2v: 0.0613 (0.0616)  time: 0.1668  data: 0.0708  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16561608
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [37]  [  0/187]  eta: 0:08:48  lr: 0.0001  samples/s: 867.003  loss: 0.0880 (0.0880)  loss_g1v: 0.0880 (0.0880)  loss_g2v: 0.0227 (0.0227)  time: 2.8262  data: 2.5307  max mem: 24715
+Epoch: [37]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 990.592  loss: 0.0874 (0.0880)  loss_g1v: 0.0874 (0.0880)  loss_g2v: 0.0221 (0.0222)  time: 0.2830  data: 0.0005  max mem: 24715
+Epoch: [37]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 989.725  loss: 0.0883 (0.0882)  loss_g1v: 0.0883 (0.0882)  loss_g2v: 0.0221 (0.0222)  time: 0.2773  data: 0.0005  max mem: 24715
+Epoch: [37]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.837  loss: 0.0889 (0.0884)  loss_g1v: 0.0889 (0.0884)  loss_g2v: 0.0223 (0.0222)  time: 0.2698  data: 0.0005  max mem: 24715
+Epoch: [37] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:23  loss: 0.1658 (0.1658)  loss_g1v: 0.1658 (0.1658)  loss_g2v: 0.0619 (0.0619)  time: 3.4931  data: 3.4032  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1633 (0.1636)  loss_g1v: 0.1633 (0.1636)  loss_g2v: 0.0602 (0.0603)  time: 0.1392  data: 0.0402  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16335718
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [38]  [  0/187]  eta: 0:07:17  lr: 0.0001  samples/s: 937.736  loss: 0.0895 (0.0895)  loss_g1v: 0.0895 (0.0895)  loss_g2v: 0.0221 (0.0221)  time: 2.3422  data: 2.0691  max mem: 24715
+Epoch: [38]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 837.434  loss: 0.0871 (0.0869)  loss_g1v: 0.0871 (0.0869)  loss_g2v: 0.0216 (0.0217)  time: 0.2774  data: 0.0005  max mem: 24715
+Epoch: [38]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 753.395  loss: 0.0863 (0.0869)  loss_g1v: 0.0863 (0.0869)  loss_g2v: 0.0216 (0.0217)  time: 0.2905  data: 0.0004  max mem: 24715
+Epoch: [38]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 820.985  loss: 0.0883 (0.0873)  loss_g1v: 0.0883 (0.0873)  loss_g2v: 0.0221 (0.0219)  time: 0.2742  data: 0.0004  max mem: 24715
+Epoch: [38] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1690 (0.1690)  loss_g1v: 0.1690 (0.1690)  loss_g2v: 0.0640 (0.0640)  time: 1.9862  data: 1.8961  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1670 (0.1678)  loss_g1v: 0.1670 (0.1678)  loss_g2v: 0.0620 (0.0623)  time: 0.2034  data: 0.1059  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16780579
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [39]  [  0/187]  eta: 0:07:26  lr: 0.0001  samples/s: 930.591  loss: 0.0859 (0.0859)  loss_g1v: 0.0859 (0.0859)  loss_g2v: 0.0216 (0.0216)  time: 2.3855  data: 2.1101  max mem: 24715
+Epoch: [39]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 936.901  loss: 0.0860 (0.0859)  loss_g1v: 0.0860 (0.0859)  loss_g2v: 0.0214 (0.0213)  time: 0.2749  data: 0.0005  max mem: 24715
+Epoch: [39]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.181  loss: 0.0868 (0.0865)  loss_g1v: 0.0868 (0.0865)  loss_g2v: 0.0219 (0.0216)  time: 0.2738  data: 0.0005  max mem: 24715
+Epoch: [39]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 927.044  loss: 0.0871 (0.0866)  loss_g1v: 0.0871 (0.0866)  loss_g2v: 0.0216 (0.0216)  time: 0.2811  data: 0.0005  max mem: 24715
+Epoch: [39] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:23  loss: 0.1668 (0.1668)  loss_g1v: 0.1668 (0.1668)  loss_g2v: 0.0634 (0.0634)  time: 3.4867  data: 3.3967  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1659 (0.1657)  loss_g1v: 0.1659 (0.1657)  loss_g2v: 0.0617 (0.0618)  time: 0.1396  data: 0.0442  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16598522
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [40]  [  0/187]  eta: 0:07:27  lr: 0.0001  samples/s: 944.058  loss: 0.0875 (0.0875)  loss_g1v: 0.0875 (0.0875)  loss_g2v: 0.0222 (0.0222)  time: 2.3942  data: 2.1229  max mem: 24715
+Epoch: [40]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 724.557  loss: 0.0851 (0.0852)  loss_g1v: 0.0851 (0.0852)  loss_g2v: 0.0209 (0.0210)  time: 0.2931  data: 0.0005  max mem: 24715
+Epoch: [40]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 983.670  loss: 0.0857 (0.0854)  loss_g1v: 0.0857 (0.0854)  loss_g2v: 0.0214 (0.0211)  time: 0.2795  data: 0.0005  max mem: 24715
+Epoch: [40]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 875.216  loss: 0.0848 (0.0855)  loss_g1v: 0.0848 (0.0855)  loss_g2v: 0.0211 (0.0212)  time: 0.2704  data: 0.0005  max mem: 24715
+Epoch: [40] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1659 (0.1659)  loss_g1v: 0.1659 (0.1659)  loss_g2v: 0.0626 (0.0626)  time: 2.1915  data: 2.1018  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1647 (0.1646)  loss_g1v: 0.1647 (0.1646)  loss_g2v: 0.0607 (0.0608)  time: 0.2244  data: 0.1290  max mem: 24715
+Test: Total time: 0:00:07
+ * Loss 0.16468600
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [41]  [  0/187]  eta: 0:09:48  lr: 0.0001  samples/s: 885.337  loss: 0.0838 (0.0838)  loss_g1v: 0.0838 (0.0838)  loss_g2v: 0.0210 (0.0210)  time: 3.1446  data: 2.8553  max mem: 24715
+Epoch: [41]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 894.546  loss: 0.0845 (0.0844)  loss_g1v: 0.0845 (0.0844)  loss_g2v: 0.0208 (0.0207)  time: 0.2897  data: 0.0005  max mem: 24715
+Epoch: [41]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.075  loss: 0.0846 (0.0845)  loss_g1v: 0.0846 (0.0845)  loss_g2v: 0.0210 (0.0208)  time: 0.2855  data: 0.0004  max mem: 24715
+Epoch: [41]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 974.844  loss: 0.0852 (0.0848)  loss_g1v: 0.0852 (0.0848)  loss_g2v: 0.0211 (0.0210)  time: 0.2770  data: 0.0004  max mem: 24715
+Epoch: [41] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1618 (0.1618)  loss_g1v: 0.1618 (0.1618)  loss_g2v: 0.0586 (0.0586)  time: 2.1877  data: 2.0977  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1648 (0.1645)  loss_g1v: 0.1648 (0.1645)  loss_g2v: 0.0602 (0.0600)  time: 0.1919  data: 0.0954  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16465427
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [42]  [  0/187]  eta: 0:11:16  lr: 0.0001  samples/s: 907.846  loss: 0.0823 (0.0823)  loss_g1v: 0.0823 (0.0823)  loss_g2v: 0.0197 (0.0197)  time: 3.6201  data: 3.3379  max mem: 24715
+Epoch: [42]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 985.315  loss: 0.0846 (0.0843)  loss_g1v: 0.0846 (0.0843)  loss_g2v: 0.0210 (0.0208)  time: 0.2709  data: 0.0004  max mem: 24715
+Epoch: [42]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 852.185  loss: 0.0837 (0.0844)  loss_g1v: 0.0837 (0.0844)  loss_g2v: 0.0207 (0.0208)  time: 0.2900  data: 0.0005  max mem: 24715
+Epoch: [42]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 828.698  loss: 0.0841 (0.0844)  loss_g1v: 0.0841 (0.0844)  loss_g2v: 0.0207 (0.0209)  time: 0.2760  data: 0.0004  max mem: 24715
+Epoch: [42] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:11  loss: 0.1630 (0.1630)  loss_g1v: 0.1630 (0.1630)  loss_g2v: 0.0599 (0.0599)  time: 2.9955  data: 2.9054  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1643 (0.1645)  loss_g1v: 0.1643 (0.1645)  loss_g2v: 0.0609 (0.0612)  time: 0.1654  data: 0.0688  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16451970
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [43]  [  0/187]  eta: 0:11:15  lr: 0.0001  samples/s: 905.176  loss: 0.0852 (0.0852)  loss_g1v: 0.0852 (0.0852)  loss_g2v: 0.0212 (0.0212)  time: 3.6102  data: 3.3271  max mem: 24715
+Epoch: [43]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 971.840  loss: 0.0828 (0.0838)  loss_g1v: 0.0828 (0.0838)  loss_g2v: 0.0205 (0.0206)  time: 0.2684  data: 0.0004  max mem: 24715
+Epoch: [43]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 850.763  loss: 0.0829 (0.0836)  loss_g1v: 0.0829 (0.0836)  loss_g2v: 0.0201 (0.0205)  time: 0.2885  data: 0.0005  max mem: 24715
+Epoch: [43]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.773  loss: 0.0833 (0.0838)  loss_g1v: 0.0833 (0.0838)  loss_g2v: 0.0206 (0.0206)  time: 0.2798  data: 0.0005  max mem: 24715
+Epoch: [43] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:10  loss: 0.1691 (0.1691)  loss_g1v: 0.1691 (0.1691)  loss_g2v: 0.0631 (0.0631)  time: 2.9458  data: 2.8558  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1677 (0.1677)  loss_g1v: 0.1677 (0.1677)  loss_g2v: 0.0623 (0.0619)  time: 0.1606  data: 0.0705  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16773153
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [44]  [  0/187]  eta: 0:07:19  lr: 0.0001  samples/s: 905.540  loss: 0.0824 (0.0824)  loss_g1v: 0.0824 (0.0824)  loss_g2v: 0.0206 (0.0206)  time: 2.3481  data: 2.0652  max mem: 24715
+Epoch: [44]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 968.962  loss: 0.0814 (0.0823)  loss_g1v: 0.0814 (0.0823)  loss_g2v: 0.0197 (0.0201)  time: 0.2868  data: 0.0005  max mem: 24715
+Epoch: [44]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 987.015  loss: 0.0818 (0.0823)  loss_g1v: 0.0818 (0.0823)  loss_g2v: 0.0201 (0.0201)  time: 0.2696  data: 0.0004  max mem: 24715
+Epoch: [44]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.417  loss: 0.0832 (0.0827)  loss_g1v: 0.0832 (0.0827)  loss_g2v: 0.0204 (0.0202)  time: 0.2918  data: 0.0005  max mem: 24715
+Epoch: [44] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:34  loss: 0.1679 (0.1679)  loss_g1v: 0.1679 (0.1679)  loss_g2v: 0.0644 (0.0644)  time: 3.9533  data: 3.8634  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1665 (0.1670)  loss_g1v: 0.1665 (0.1670)  loss_g2v: 0.0624 (0.0629)  time: 0.1213  data: 0.0264  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16717627
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [45]  [  0/187]  eta: 0:10:23  lr: 0.0001  samples/s: 924.571  loss: 0.0822 (0.0822)  loss_g1v: 0.0822 (0.0822)  loss_g2v: 0.0197 (0.0197)  time: 3.3355  data: 3.0584  max mem: 24715
+Epoch: [45]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.175  loss: 0.0819 (0.0817)  loss_g1v: 0.0819 (0.0817)  loss_g2v: 0.0200 (0.0199)  time: 0.2644  data: 0.0004  max mem: 24715
+Epoch: [45]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.250  loss: 0.0821 (0.0822)  loss_g1v: 0.0821 (0.0822)  loss_g2v: 0.0202 (0.0201)  time: 0.2655  data: 0.0004  max mem: 24715
+Epoch: [45]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.371  loss: 0.0827 (0.0824)  loss_g1v: 0.0827 (0.0824)  loss_g2v: 0.0202 (0.0202)  time: 0.2863  data: 0.0035  max mem: 24715
+Epoch: [45] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1674 (0.1674)  loss_g1v: 0.1674 (0.1674)  loss_g2v: 0.0627 (0.0627)  time: 2.1849  data: 2.0950  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1657 (0.1653)  loss_g1v: 0.1657 (0.1653)  loss_g2v: 0.0614 (0.0617)  time: 0.1959  data: 0.0914  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16552898
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [46]  [  0/187]  eta: 0:07:08  lr: 0.0001  samples/s: 907.508  loss: 0.0834 (0.0834)  loss_g1v: 0.0834 (0.0834)  loss_g2v: 0.0200 (0.0200)  time: 2.2892  data: 2.0069  max mem: 24715
+Epoch: [46]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.919  loss: 0.0816 (0.0815)  loss_g1v: 0.0816 (0.0815)  loss_g2v: 0.0200 (0.0199)  time: 0.2794  data: 0.0004  max mem: 24715
+Epoch: [46]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 974.970  loss: 0.0823 (0.0819)  loss_g1v: 0.0823 (0.0819)  loss_g2v: 0.0201 (0.0200)  time: 0.2754  data: 0.0005  max mem: 24715
+Epoch: [46]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.477  loss: 0.0821 (0.0819)  loss_g1v: 0.0821 (0.0819)  loss_g2v: 0.0201 (0.0200)  time: 0.2707  data: 0.0004  max mem: 24715
+Epoch: [46] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:21  loss: 0.1648 (0.1648)  loss_g1v: 0.1648 (0.1648)  loss_g2v: 0.0607 (0.0607)  time: 3.4050  data: 3.3124  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1677 (0.1673)  loss_g1v: 0.1677 (0.1673)  loss_g2v: 0.0617 (0.0618)  time: 0.1525  data: 0.0569  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16726759
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [47]  [  0/187]  eta: 0:07:28  lr: 0.0001  samples/s: 920.295  loss: 0.0802 (0.0802)  loss_g1v: 0.0802 (0.0802)  loss_g2v: 0.0192 (0.0192)  time: 2.3961  data: 2.1177  max mem: 24715
+Epoch: [47]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 804.484  loss: 0.0808 (0.0815)  loss_g1v: 0.0808 (0.0815)  loss_g2v: 0.0194 (0.0197)  time: 0.2702  data: 0.0005  max mem: 24715
+Epoch: [47]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.478  loss: 0.0812 (0.0813)  loss_g1v: 0.0812 (0.0813)  loss_g2v: 0.0197 (0.0197)  time: 0.2691  data: 0.0004  max mem: 24715
+Epoch: [47]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 990.391  loss: 0.0804 (0.0813)  loss_g1v: 0.0804 (0.0813)  loss_g2v: 0.0198 (0.0198)  time: 0.2728  data: 0.0004  max mem: 24715
+Epoch: [47] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:58  loss: 0.1686 (0.1686)  loss_g1v: 0.1686 (0.1686)  loss_g2v: 0.0646 (0.0646)  time: 2.4356  data: 2.3457  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1648 (0.1649)  loss_g1v: 0.1648 (0.1649)  loss_g2v: 0.0612 (0.0615)  time: 0.1700  data: 0.0710  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16486975
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [48]  [  0/187]  eta: 0:11:52  lr: 0.0001  samples/s: 906.859  loss: 0.0815 (0.0815)  loss_g1v: 0.0815 (0.0815)  loss_g2v: 0.0197 (0.0197)  time: 3.8097  data: 3.5272  max mem: 24715
+Epoch: [48]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 991.044  loss: 0.0807 (0.0809)  loss_g1v: 0.0807 (0.0809)  loss_g2v: 0.0197 (0.0196)  time: 0.2739  data: 0.0004  max mem: 24715
+Epoch: [48]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 710.427  loss: 0.0805 (0.0807)  loss_g1v: 0.0805 (0.0807)  loss_g2v: 0.0194 (0.0195)  time: 0.2837  data: 0.0004  max mem: 24715
+Epoch: [48]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.769  loss: 0.0815 (0.0808)  loss_g1v: 0.0815 (0.0808)  loss_g2v: 0.0199 (0.0196)  time: 0.2851  data: 0.0004  max mem: 24715
+Epoch: [48] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:00:55  loss: 0.1672 (0.1672)  loss_g1v: 0.1672 (0.1672)  loss_g2v: 0.0633 (0.0633)  time: 2.3155  data: 2.2256  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1664 (0.1668)  loss_g1v: 0.1664 (0.1668)  loss_g2v: 0.0627 (0.0629)  time: 0.2045  data: 0.1100  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16674334
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [49]  [  0/187]  eta: 0:09:01  lr: 0.0001  samples/s: 884.285  loss: 0.0819 (0.0819)  loss_g1v: 0.0819 (0.0819)  loss_g2v: 0.0197 (0.0197)  time: 2.8960  data: 2.6063  max mem: 24715
+Epoch: [49]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 828.331  loss: 0.0799 (0.0805)  loss_g1v: 0.0799 (0.0805)  loss_g2v: 0.0195 (0.0195)  time: 0.2885  data: 0.0005  max mem: 24715
+Epoch: [49]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 988.248  loss: 0.0793 (0.0800)  loss_g1v: 0.0793 (0.0800)  loss_g2v: 0.0194 (0.0193)  time: 0.2690  data: 0.0005  max mem: 24715
+Epoch: [49]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 813.936  loss: 0.0807 (0.0803)  loss_g1v: 0.0807 (0.0803)  loss_g2v: 0.0195 (0.0195)  time: 0.2866  data: 0.0004  max mem: 24715
+Epoch: [49] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:36  loss: 0.1708 (0.1708)  loss_g1v: 0.1708 (0.1708)  loss_g2v: 0.0640 (0.0640)  time: 4.0235  data: 3.9338  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1682 (0.1689)  loss_g1v: 0.1682 (0.1689)  loss_g2v: 0.0623 (0.0627)  time: 0.1184  data: 0.0171  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16869764
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [50]  [  0/187]  eta: 0:08:57  lr: 0.0001  samples/s: 884.551  loss: 0.0800 (0.0800)  loss_g1v: 0.0800 (0.0800)  loss_g2v: 0.0192 (0.0192)  time: 2.8720  data: 2.5823  max mem: 24715
+Epoch: [50]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 989.310  loss: 0.0785 (0.0794)  loss_g1v: 0.0785 (0.0794)  loss_g2v: 0.0189 (0.0191)  time: 0.2785  data: 0.0035  max mem: 24715
+Epoch: [50]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 988.874  loss: 0.0792 (0.0793)  loss_g1v: 0.0792 (0.0793)  loss_g2v: 0.0192 (0.0191)  time: 0.2854  data: 0.0005  max mem: 24715
+Epoch: [50]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 988.828  loss: 0.0798 (0.0795)  loss_g1v: 0.0798 (0.0795)  loss_g2v: 0.0193 (0.0192)  time: 0.2779  data: 0.0005  max mem: 24715
+Epoch: [50] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:41  loss: 0.1640 (0.1640)  loss_g1v: 0.1640 (0.1640)  loss_g2v: 0.0608 (0.0608)  time: 4.2105  data: 4.1206  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1652 (0.1647)  loss_g1v: 0.1652 (0.1647)  loss_g2v: 0.0618 (0.0618)  time: 0.1032  data: 0.0091  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16479636
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [51]  [  0/187]  eta: 0:06:47  lr: 0.0001  samples/s: 899.201  loss: 0.0785 (0.0785)  loss_g1v: 0.0785 (0.0785)  loss_g2v: 0.0187 (0.0187)  time: 2.1806  data: 1.8957  max mem: 24715
+Epoch: [51]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 988.350  loss: 0.0786 (0.0788)  loss_g1v: 0.0786 (0.0788)  loss_g2v: 0.0190 (0.0189)  time: 0.2865  data: 0.0005  max mem: 24715
+Epoch: [51]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 963.908  loss: 0.0782 (0.0787)  loss_g1v: 0.0782 (0.0787)  loss_g2v: 0.0187 (0.0189)  time: 0.2798  data: 0.0004  max mem: 24715
+Epoch: [51]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 829.682  loss: 0.0793 (0.0789)  loss_g1v: 0.0793 (0.0789)  loss_g2v: 0.0191 (0.0190)  time: 0.2715  data: 0.0004  max mem: 24715
+Epoch: [51] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:14  loss: 0.1670 (0.1670)  loss_g1v: 0.1670 (0.1670)  loss_g2v: 0.0612 (0.0612)  time: 3.1181  data: 3.0285  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1692 (0.1694)  loss_g1v: 0.1692 (0.1694)  loss_g2v: 0.0632 (0.0634)  time: 0.1598  data: 0.0659  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16938935
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [52]  [  0/187]  eta: 0:10:08  lr: 0.0001  samples/s: 930.730  loss: 0.0756 (0.0756)  loss_g1v: 0.0756 (0.0756)  loss_g2v: 0.0178 (0.0178)  time: 3.2515  data: 2.9762  max mem: 24715
+Epoch: [52]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 989.404  loss: 0.0779 (0.0777)  loss_g1v: 0.0779 (0.0777)  loss_g2v: 0.0187 (0.0186)  time: 0.2758  data: 0.0038  max mem: 24715
+Epoch: [52]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 981.180  loss: 0.0786 (0.0783)  loss_g1v: 0.0786 (0.0783)  loss_g2v: 0.0188 (0.0188)  time: 0.2868  data: 0.0005  max mem: 24715
+Epoch: [52]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.466  loss: 0.0785 (0.0784)  loss_g1v: 0.0785 (0.0784)  loss_g2v: 0.0189 (0.0188)  time: 0.2741  data: 0.0005  max mem: 24715
+Epoch: [52] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:59  loss: 0.1605 (0.1605)  loss_g1v: 0.1605 (0.1605)  loss_g2v: 0.0576 (0.0576)  time: 2.4923  data: 2.4023  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1639 (0.1636)  loss_g1v: 0.1639 (0.1636)  loss_g2v: 0.0601 (0.0601)  time: 0.1842  data: 0.0837  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16366680
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [53]  [  0/187]  eta: 0:12:00  lr: 0.0001  samples/s: 766.023  loss: 0.0767 (0.0767)  loss_g1v: 0.0767 (0.0767)  loss_g2v: 0.0186 (0.0186)  time: 3.8508  data: 3.5164  max mem: 24715
+Epoch: [53]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 955.490  loss: 0.0778 (0.0782)  loss_g1v: 0.0778 (0.0782)  loss_g2v: 0.0188 (0.0188)  time: 0.2871  data: 0.0004  max mem: 24715
+Epoch: [53]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.299  loss: 0.0780 (0.0782)  loss_g1v: 0.0780 (0.0782)  loss_g2v: 0.0188 (0.0188)  time: 0.2694  data: 0.0005  max mem: 24715
+Epoch: [53]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.158  loss: 0.0784 (0.0783)  loss_g1v: 0.0784 (0.0783)  loss_g2v: 0.0189 (0.0188)  time: 0.2665  data: 0.0004  max mem: 24715
+Epoch: [53] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1615 (0.1615)  loss_g1v: 0.1615 (0.1615)  loss_g2v: 0.0599 (0.0599)  time: 2.1727  data: 2.0828  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1651 (0.1649)  loss_g1v: 0.1651 (0.1649)  loss_g2v: 0.0606 (0.0611)  time: 0.2099  data: 0.1148  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16475252
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [54]  [  0/187]  eta: 0:11:28  lr: 0.0001  samples/s: 891.714  loss: 0.0777 (0.0777)  loss_g1v: 0.0777 (0.0777)  loss_g2v: 0.0190 (0.0190)  time: 3.6844  data: 3.3971  max mem: 24715
+Epoch: [54]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 990.639  loss: 0.0768 (0.0772)  loss_g1v: 0.0768 (0.0772)  loss_g2v: 0.0182 (0.0184)  time: 0.2812  data: 0.0005  max mem: 24715
+Epoch: [54]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 811.876  loss: 0.0772 (0.0775)  loss_g1v: 0.0772 (0.0775)  loss_g2v: 0.0183 (0.0185)  time: 0.2859  data: 0.0004  max mem: 24715
+Epoch: [54]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.212  loss: 0.0775 (0.0775)  loss_g1v: 0.0775 (0.0775)  loss_g2v: 0.0185 (0.0185)  time: 0.2709  data: 0.0004  max mem: 24715
+Epoch: [54] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:54  loss: 0.1642 (0.1642)  loss_g1v: 0.1642 (0.1642)  loss_g2v: 0.0609 (0.0609)  time: 2.2802  data: 2.1901  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1638 (0.1637)  loss_g1v: 0.1638 (0.1637)  loss_g2v: 0.0612 (0.0609)  time: 0.2023  data: 0.1062  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16383956
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [55]  [  0/187]  eta: 0:13:05  lr: 0.0001  samples/s: 941.337  loss: 0.0756 (0.0756)  loss_g1v: 0.0756 (0.0756)  loss_g2v: 0.0178 (0.0178)  time: 4.2027  data: 3.9305  max mem: 24715
+Epoch: [55]  [ 50/187]  eta: 0:00:50  lr: 0.0001  samples/s: 915.540  loss: 0.0759 (0.0766)  loss_g1v: 0.0759 (0.0766)  loss_g2v: 0.0179 (0.0182)  time: 0.2868  data: 0.0005  max mem: 24715
+Epoch: [55]  [100/187]  eta: 0:00:28  lr: 0.0001  samples/s: 990.829  loss: 0.0769 (0.0768)  loss_g1v: 0.0769 (0.0768)  loss_g2v: 0.0186 (0.0183)  time: 0.2815  data: 0.0005  max mem: 24715
+Epoch: [55]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.720  loss: 0.0768 (0.0769)  loss_g1v: 0.0768 (0.0769)  loss_g2v: 0.0184 (0.0184)  time: 0.2903  data: 0.0005  max mem: 24715
+Epoch: [55] Total time: 0:00:57
+Test:  [ 0/24]  eta: 0:00:54  loss: 0.1666 (0.1666)  loss_g1v: 0.1666 (0.1666)  loss_g2v: 0.0627 (0.0627)  time: 2.2820  data: 2.1921  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1631 (0.1641)  loss_g1v: 0.1631 (0.1641)  loss_g2v: 0.0610 (0.0608)  time: 0.2037  data: 0.1062  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16399912
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [56]  [  0/187]  eta: 0:12:28  lr: 0.0001  samples/s: 723.036  loss: 0.0766 (0.0766)  loss_g1v: 0.0766 (0.0766)  loss_g2v: 0.0173 (0.0173)  time: 4.0030  data: 3.6488  max mem: 24715
+Epoch: [56]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 855.725  loss: 0.0759 (0.0762)  loss_g1v: 0.0759 (0.0762)  loss_g2v: 0.0180 (0.0180)  time: 0.2812  data: 0.0004  max mem: 24715
+Epoch: [56]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 926.536  loss: 0.0760 (0.0760)  loss_g1v: 0.0760 (0.0760)  loss_g2v: 0.0179 (0.0180)  time: 0.2779  data: 0.0004  max mem: 24715
+Epoch: [56]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 864.361  loss: 0.0757 (0.0761)  loss_g1v: 0.0757 (0.0761)  loss_g2v: 0.0180 (0.0181)  time: 0.2671  data: 0.0004  max mem: 24715
+Epoch: [56] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:11  loss: 0.1664 (0.1664)  loss_g1v: 0.1664 (0.1664)  loss_g2v: 0.0624 (0.0624)  time: 2.9668  data: 2.8768  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1657 (0.1658)  loss_g1v: 0.1657 (0.1658)  loss_g2v: 0.0615 (0.0623)  time: 0.1648  data: 0.0692  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16626711
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [57]  [  0/187]  eta: 0:09:23  lr: 0.0001  samples/s: 914.237  loss: 0.0758 (0.0758)  loss_g1v: 0.0758 (0.0758)  loss_g2v: 0.0175 (0.0175)  time: 3.0152  data: 2.7349  max mem: 24715
+Epoch: [57]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 988.937  loss: 0.0753 (0.0755)  loss_g1v: 0.0753 (0.0755)  loss_g2v: 0.0179 (0.0179)  time: 0.2820  data: 0.0005  max mem: 24715
+Epoch: [57]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.282  loss: 0.0754 (0.0755)  loss_g1v: 0.0754 (0.0755)  loss_g2v: 0.0179 (0.0179)  time: 0.2794  data: 0.0006  max mem: 24715
+Epoch: [57]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 985.035  loss: 0.0753 (0.0755)  loss_g1v: 0.0753 (0.0755)  loss_g2v: 0.0179 (0.0179)  time: 0.2644  data: 0.0005  max mem: 24715
+Epoch: [57] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1645 (0.1645)  loss_g1v: 0.1645 (0.1645)  loss_g2v: 0.0607 (0.0607)  time: 1.9807  data: 1.8907  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1659 (0.1658)  loss_g1v: 0.1659 (0.1658)  loss_g2v: 0.0622 (0.0623)  time: 0.2056  data: 0.1060  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16582190
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [58]  [  0/187]  eta: 0:10:54  lr: 0.0001  samples/s: 889.849  loss: 0.0774 (0.0774)  loss_g1v: 0.0774 (0.0774)  loss_g2v: 0.0181 (0.0181)  time: 3.4976  data: 3.2097  max mem: 24715
+Epoch: [58]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 941.076  loss: 0.0752 (0.0753)  loss_g1v: 0.0752 (0.0753)  loss_g2v: 0.0178 (0.0179)  time: 0.2812  data: 0.0004  max mem: 24715
+Epoch: [58]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.426  loss: 0.0741 (0.0753)  loss_g1v: 0.0741 (0.0753)  loss_g2v: 0.0175 (0.0178)  time: 0.2844  data: 0.0004  max mem: 24715
+Epoch: [58]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 988.667  loss: 0.0751 (0.0752)  loss_g1v: 0.0751 (0.0752)  loss_g2v: 0.0178 (0.0178)  time: 0.2804  data: 0.0004  max mem: 24715
+Epoch: [58] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:13  loss: 0.1655 (0.1655)  loss_g1v: 0.1655 (0.1655)  loss_g2v: 0.0622 (0.0622)  time: 3.0502  data: 2.9602  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1655 (0.1653)  loss_g1v: 0.1655 (0.1653)  loss_g2v: 0.0621 (0.0623)  time: 0.1549  data: 0.0541  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16539715
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [59]  [  0/187]  eta: 0:11:13  lr: 0.0001  samples/s: 854.984  loss: 0.0765 (0.0765)  loss_g1v: 0.0765 (0.0765)  loss_g2v: 0.0183 (0.0183)  time: 3.6007  data: 3.3011  max mem: 24715
+Epoch: [59]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.461  loss: 0.0748 (0.0750)  loss_g1v: 0.0748 (0.0750)  loss_g2v: 0.0177 (0.0178)  time: 0.2761  data: 0.0005  max mem: 24715
+Epoch: [59]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.283  loss: 0.0752 (0.0752)  loss_g1v: 0.0752 (0.0752)  loss_g2v: 0.0178 (0.0178)  time: 0.2715  data: 0.0006  max mem: 24715
+Epoch: [59]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 987.971  loss: 0.0751 (0.0752)  loss_g1v: 0.0751 (0.0752)  loss_g2v: 0.0180 (0.0178)  time: 0.2650  data: 0.0005  max mem: 24715
+Epoch: [59] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:20  loss: 0.1650 (0.1650)  loss_g1v: 0.1650 (0.1650)  loss_g2v: 0.0600 (0.0600)  time: 3.3347  data: 3.2447  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1677 (0.1676)  loss_g1v: 0.1677 (0.1676)  loss_g2v: 0.0620 (0.0622)  time: 0.1440  data: 0.0534  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16755940
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [60]  [  0/187]  eta: 0:10:39  lr: 0.0001  samples/s: 839.550  loss: 0.0728 (0.0728)  loss_g1v: 0.0728 (0.0728)  loss_g2v: 0.0170 (0.0170)  time: 3.4185  data: 3.1135  max mem: 24715
+Epoch: [60]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 847.037  loss: 0.0737 (0.0737)  loss_g1v: 0.0737 (0.0737)  loss_g2v: 0.0174 (0.0174)  time: 0.2882  data: 0.0004  max mem: 24715
+Epoch: [60]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 848.395  loss: 0.0749 (0.0742)  loss_g1v: 0.0749 (0.0742)  loss_g2v: 0.0177 (0.0175)  time: 0.2880  data: 0.0004  max mem: 24715
+Epoch: [60]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.520  loss: 0.0746 (0.0745)  loss_g1v: 0.0746 (0.0745)  loss_g2v: 0.0177 (0.0176)  time: 0.2840  data: 0.0004  max mem: 24715
+Epoch: [60] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:01  loss: 0.1646 (0.1646)  loss_g1v: 0.1646 (0.1646)  loss_g2v: 0.0599 (0.0599)  time: 2.5513  data: 2.4606  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1648 (0.1643)  loss_g1v: 0.1648 (0.1643)  loss_g2v: 0.0609 (0.0609)  time: 0.1813  data: 0.0864  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16434300
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [61]  [  0/187]  eta: 0:10:48  lr: 0.0001  samples/s: 925.499  loss: 0.0753 (0.0753)  loss_g1v: 0.0753 (0.0753)  loss_g2v: 0.0180 (0.0180)  time: 3.4665  data: 3.1897  max mem: 24715
+Epoch: [61]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 991.030  loss: 0.0738 (0.0742)  loss_g1v: 0.0738 (0.0742)  loss_g2v: 0.0175 (0.0175)  time: 0.2815  data: 0.0004  max mem: 24715
+Epoch: [61]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.054  loss: 0.0743 (0.0743)  loss_g1v: 0.0743 (0.0743)  loss_g2v: 0.0176 (0.0175)  time: 0.2730  data: 0.0004  max mem: 24715
+Epoch: [61]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.423  loss: 0.0745 (0.0744)  loss_g1v: 0.0745 (0.0744)  loss_g2v: 0.0174 (0.0175)  time: 0.2810  data: 0.0004  max mem: 24715
+Epoch: [61] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:26  loss: 0.1669 (0.1669)  loss_g1v: 0.1669 (0.1669)  loss_g2v: 0.0607 (0.0607)  time: 3.6203  data: 3.5301  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1685 (0.1680)  loss_g1v: 0.1685 (0.1680)  loss_g2v: 0.0627 (0.0624)  time: 0.1191  data: 0.0279  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16800844
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [62]  [  0/187]  eta: 0:11:26  lr: 0.0001  samples/s: 888.189  loss: 0.0736 (0.0736)  loss_g1v: 0.0736 (0.0736)  loss_g2v: 0.0178 (0.0178)  time: 3.6725  data: 3.3841  max mem: 24715
+Epoch: [62]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 861.891  loss: 0.0735 (0.0737)  loss_g1v: 0.0735 (0.0737)  loss_g2v: 0.0173 (0.0173)  time: 0.2875  data: 0.0005  max mem: 24715
+Epoch: [62]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 985.630  loss: 0.0743 (0.0737)  loss_g1v: 0.0743 (0.0737)  loss_g2v: 0.0175 (0.0173)  time: 0.2718  data: 0.0005  max mem: 24715
+Epoch: [62]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.628  loss: 0.0738 (0.0738)  loss_g1v: 0.0738 (0.0738)  loss_g2v: 0.0174 (0.0173)  time: 0.2818  data: 0.0004  max mem: 24715
+Epoch: [62] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:22  loss: 0.1613 (0.1613)  loss_g1v: 0.1613 (0.1613)  loss_g2v: 0.0592 (0.0592)  time: 3.4303  data: 3.3404  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1635 (0.1635)  loss_g1v: 0.1635 (0.1635)  loss_g2v: 0.0604 (0.0600)  time: 0.1404  data: 0.0443  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16350364
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [63]  [  0/187]  eta: 0:06:45  lr: 0.0001  samples/s: 902.414  loss: 0.0734 (0.0734)  loss_g1v: 0.0734 (0.0734)  loss_g2v: 0.0173 (0.0173)  time: 2.1667  data: 1.8829  max mem: 24715
+Epoch: [63]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 991.030  loss: 0.0735 (0.0732)  loss_g1v: 0.0735 (0.0732)  loss_g2v: 0.0173 (0.0171)  time: 0.2785  data: 0.0005  max mem: 24715
+Epoch: [63]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.749  loss: 0.0733 (0.0734)  loss_g1v: 0.0733 (0.0734)  loss_g2v: 0.0172 (0.0172)  time: 0.2786  data: 0.0005  max mem: 24715
+Epoch: [63]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 875.928  loss: 0.0739 (0.0735)  loss_g1v: 0.0739 (0.0735)  loss_g2v: 0.0176 (0.0173)  time: 0.2699  data: 0.0004  max mem: 24715
+Epoch: [63] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:32  loss: 0.1667 (0.1667)  loss_g1v: 0.1667 (0.1667)  loss_g2v: 0.0611 (0.0611)  time: 3.8422  data: 3.7521  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1664 (0.1664)  loss_g1v: 0.1664 (0.1664)  loss_g2v: 0.0617 (0.0615)  time: 0.1064  data: 0.0133  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16649645
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [64]  [  0/187]  eta: 0:07:50  lr: 0.0001  samples/s: 767.174  loss: 0.0737 (0.0737)  loss_g1v: 0.0737 (0.0737)  loss_g2v: 0.0173 (0.0173)  time: 2.5156  data: 2.1818  max mem: 24715
+Epoch: [64]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 988.545  loss: 0.0731 (0.0737)  loss_g1v: 0.0731 (0.0737)  loss_g2v: 0.0172 (0.0173)  time: 0.2659  data: 0.0004  max mem: 24715
+Epoch: [64]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.502  loss: 0.0722 (0.0732)  loss_g1v: 0.0722 (0.0732)  loss_g2v: 0.0169 (0.0172)  time: 0.2692  data: 0.0004  max mem: 24715
+Epoch: [64]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 988.998  loss: 0.0719 (0.0730)  loss_g1v: 0.0719 (0.0730)  loss_g2v: 0.0169 (0.0171)  time: 0.2645  data: 0.0006  max mem: 24715
+Epoch: [64] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1695 (0.1695)  loss_g1v: 0.1695 (0.1695)  loss_g2v: 0.0621 (0.0621)  time: 1.9719  data: 1.8820  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1690 (0.1693)  loss_g1v: 0.1690 (0.1693)  loss_g2v: 0.0623 (0.0626)  time: 0.2178  data: 0.1189  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16963093
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [65]  [  0/187]  eta: 0:09:37  lr: 0.0001  samples/s: 919.464  loss: 0.0719 (0.0719)  loss_g1v: 0.0719 (0.0719)  loss_g2v: 0.0168 (0.0168)  time: 3.0889  data: 2.8102  max mem: 24715
+Epoch: [65]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.600  loss: 0.0712 (0.0720)  loss_g1v: 0.0712 (0.0720)  loss_g2v: 0.0168 (0.0169)  time: 0.2763  data: 0.0004  max mem: 24715
+Epoch: [65]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.435  loss: 0.0735 (0.0726)  loss_g1v: 0.0735 (0.0726)  loss_g2v: 0.0173 (0.0170)  time: 0.2685  data: 0.0004  max mem: 24715
+Epoch: [65]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 846.970  loss: 0.0730 (0.0727)  loss_g1v: 0.0730 (0.0727)  loss_g2v: 0.0170 (0.0170)  time: 0.2760  data: 0.0005  max mem: 24715
+Epoch: [65] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1671 (0.1671)  loss_g1v: 0.1671 (0.1671)  loss_g2v: 0.0627 (0.0627)  time: 1.9962  data: 1.9063  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1661 (0.1666)  loss_g1v: 0.1661 (0.1666)  loss_g2v: 0.0626 (0.0627)  time: 0.2071  data: 0.1166  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16672327
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [66]  [  0/187]  eta: 0:09:50  lr: 0.0001  samples/s: 906.720  loss: 0.0731 (0.0731)  loss_g1v: 0.0731 (0.0731)  loss_g2v: 0.0171 (0.0171)  time: 3.1569  data: 2.8743  max mem: 24715
+Epoch: [66]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.674  loss: 0.0713 (0.0717)  loss_g1v: 0.0713 (0.0717)  loss_g2v: 0.0166 (0.0167)  time: 0.2646  data: 0.0005  max mem: 24715
+Epoch: [66]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 801.574  loss: 0.0722 (0.0719)  loss_g1v: 0.0722 (0.0719)  loss_g2v: 0.0168 (0.0168)  time: 0.2731  data: 0.0005  max mem: 24715
+Epoch: [66]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.201  loss: 0.0714 (0.0720)  loss_g1v: 0.0714 (0.0720)  loss_g2v: 0.0168 (0.0168)  time: 0.2752  data: 0.0004  max mem: 24715
+Epoch: [66] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:03  loss: 0.1708 (0.1708)  loss_g1v: 0.1708 (0.1708)  loss_g2v: 0.0641 (0.0641)  time: 2.6618  data: 2.5705  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1718 (0.1716)  loss_g1v: 0.1718 (0.1716)  loss_g2v: 0.0649 (0.0650)  time: 0.1659  data: 0.0660  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17175308
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [67]  [  0/187]  eta: 0:10:46  lr: 0.0001  samples/s: 882.312  loss: 0.0701 (0.0701)  loss_g1v: 0.0701 (0.0701)  loss_g2v: 0.0162 (0.0162)  time: 3.4584  data: 3.1681  max mem: 24715
+Epoch: [67]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 990.709  loss: 0.0713 (0.0718)  loss_g1v: 0.0713 (0.0718)  loss_g2v: 0.0168 (0.0168)  time: 0.2654  data: 0.0005  max mem: 24715
+Epoch: [67]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.809  loss: 0.0714 (0.0717)  loss_g1v: 0.0714 (0.0717)  loss_g2v: 0.0165 (0.0167)  time: 0.2810  data: 0.0004  max mem: 24715
+Epoch: [67]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.029  loss: 0.0725 (0.0719)  loss_g1v: 0.0725 (0.0719)  loss_g2v: 0.0170 (0.0168)  time: 0.2812  data: 0.0005  max mem: 24715
+Epoch: [67] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:01  loss: 0.1699 (0.1699)  loss_g1v: 0.1699 (0.1699)  loss_g2v: 0.0646 (0.0646)  time: 2.5806  data: 2.4906  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1689 (0.1689)  loss_g1v: 0.1689 (0.1689)  loss_g2v: 0.0644 (0.0646)  time: 0.1772  data: 0.0824  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16878468
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [68]  [  0/187]  eta: 0:06:50  lr: 0.0001  samples/s: 915.956  loss: 0.0692 (0.0692)  loss_g1v: 0.0692 (0.0692)  loss_g2v: 0.0161 (0.0161)  time: 2.1967  data: 1.9170  max mem: 24715
+Epoch: [68]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.002  loss: 0.0703 (0.0710)  loss_g1v: 0.0703 (0.0710)  loss_g2v: 0.0164 (0.0165)  time: 0.2838  data: 0.0004  max mem: 24715
+Epoch: [68]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 988.712  loss: 0.0705 (0.0709)  loss_g1v: 0.0705 (0.0709)  loss_g2v: 0.0165 (0.0165)  time: 0.2926  data: 0.0004  max mem: 24715
+Epoch: [68]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 851.652  loss: 0.0713 (0.0710)  loss_g1v: 0.0713 (0.0710)  loss_g2v: 0.0166 (0.0165)  time: 0.2901  data: 0.0005  max mem: 24715
+Epoch: [68] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:16  loss: 0.1624 (0.1624)  loss_g1v: 0.1624 (0.1624)  loss_g2v: 0.0609 (0.0609)  time: 3.1705  data: 3.0797  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1640 (0.1645)  loss_g1v: 0.1640 (0.1645)  loss_g2v: 0.0613 (0.0613)  time: 0.1555  data: 0.0450  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16452164
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [69]  [  0/187]  eta: 0:07:23  lr: 0.0001  samples/s: 920.691  loss: 0.0698 (0.0698)  loss_g1v: 0.0698 (0.0698)  loss_g2v: 0.0160 (0.0160)  time: 2.3726  data: 2.0944  max mem: 24715
+Epoch: [69]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 990.680  loss: 0.0704 (0.0705)  loss_g1v: 0.0704 (0.0705)  loss_g2v: 0.0164 (0.0163)  time: 0.2715  data: 0.0005  max mem: 24715
+Epoch: [69]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 844.860  loss: 0.0701 (0.0706)  loss_g1v: 0.0701 (0.0706)  loss_g2v: 0.0163 (0.0164)  time: 0.2777  data: 0.0004  max mem: 24715
+Epoch: [69]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 990.690  loss: 0.0705 (0.0708)  loss_g1v: 0.0705 (0.0708)  loss_g2v: 0.0163 (0.0164)  time: 0.2710  data: 0.0005  max mem: 24715
+Epoch: [69] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:17  loss: 0.1676 (0.1676)  loss_g1v: 0.1676 (0.1676)  loss_g2v: 0.0632 (0.0632)  time: 3.2435  data: 3.1536  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1653 (0.1658)  loss_g1v: 0.1653 (0.1658)  loss_g2v: 0.0613 (0.0617)  time: 0.1502  data: 0.0564  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16559345
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [70]  [  0/187]  eta: 0:06:46  lr: 0.0001  samples/s: 896.061  loss: 0.0699 (0.0699)  loss_g1v: 0.0699 (0.0699)  loss_g2v: 0.0159 (0.0159)  time: 2.1758  data: 1.8899  max mem: 24715
+Epoch: [70]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 991.438  loss: 0.0706 (0.0704)  loss_g1v: 0.0706 (0.0704)  loss_g2v: 0.0163 (0.0164)  time: 0.2671  data: 0.0005  max mem: 24715
+Epoch: [70]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 959.390  loss: 0.0714 (0.0708)  loss_g1v: 0.0714 (0.0708)  loss_g2v: 0.0167 (0.0165)  time: 0.2709  data: 0.0004  max mem: 24715
+Epoch: [70]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 990.856  loss: 0.0703 (0.0707)  loss_g1v: 0.0703 (0.0707)  loss_g2v: 0.0164 (0.0165)  time: 0.2886  data: 0.0005  max mem: 24715
+Epoch: [70] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:19  loss: 0.1653 (0.1653)  loss_g1v: 0.1653 (0.1653)  loss_g2v: 0.0608 (0.0608)  time: 3.3076  data: 3.2175  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1667 (0.1672)  loss_g1v: 0.1667 (0.1672)  loss_g2v: 0.0632 (0.0631)  time: 0.1702  data: 0.0786  max mem: 24715
+Test: Total time: 0:00:07
+ * Loss 0.16725678
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [71]  [  0/187]  eta: 0:12:00  lr: 0.0001  samples/s: 790.872  loss: 0.0698 (0.0698)  loss_g1v: 0.0698 (0.0698)  loss_g2v: 0.0158 (0.0158)  time: 3.8532  data: 3.5294  max mem: 24715
+Epoch: [71]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 990.916  loss: 0.0691 (0.0696)  loss_g1v: 0.0691 (0.0696)  loss_g2v: 0.0159 (0.0160)  time: 0.2695  data: 0.0005  max mem: 24715
+Epoch: [71]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 872.249  loss: 0.0701 (0.0699)  loss_g1v: 0.0701 (0.0699)  loss_g2v: 0.0159 (0.0161)  time: 0.2872  data: 0.0004  max mem: 24715
+Epoch: [71]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.997  loss: 0.0698 (0.0700)  loss_g1v: 0.0698 (0.0700)  loss_g2v: 0.0164 (0.0162)  time: 0.2680  data: 0.0005  max mem: 24715
+Epoch: [71] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:08  loss: 0.1642 (0.1642)  loss_g1v: 0.1642 (0.1642)  loss_g2v: 0.0610 (0.0610)  time: 2.8607  data: 2.7706  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1645 (0.1646)  loss_g1v: 0.1645 (0.1646)  loss_g2v: 0.0617 (0.0614)  time: 0.1620  data: 0.0628  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16487779
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [72]  [  0/187]  eta: 0:09:29  lr: 0.0001  samples/s: 900.573  loss: 0.0720 (0.0720)  loss_g1v: 0.0720 (0.0720)  loss_g2v: 0.0168 (0.0168)  time: 3.0470  data: 2.7626  max mem: 24715
+Epoch: [72]  [ 50/187]  eta: 0:00:49  lr: 0.0001  samples/s: 805.220  loss: 0.0701 (0.0702)  loss_g1v: 0.0701 (0.0702)  loss_g2v: 0.0162 (0.0162)  time: 0.2827  data: 0.0005  max mem: 24715
+Epoch: [72]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 843.664  loss: 0.0695 (0.0700)  loss_g1v: 0.0695 (0.0700)  loss_g2v: 0.0162 (0.0162)  time: 0.2794  data: 0.0005  max mem: 24715
+Epoch: [72]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 949.740  loss: 0.0693 (0.0701)  loss_g1v: 0.0693 (0.0701)  loss_g2v: 0.0162 (0.0162)  time: 0.2831  data: 0.0005  max mem: 24715
+Epoch: [72] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:38  loss: 0.1670 (0.1670)  loss_g1v: 0.1670 (0.1670)  loss_g2v: 0.0619 (0.0619)  time: 4.0916  data: 4.0018  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1687 (0.1689)  loss_g1v: 0.1687 (0.1689)  loss_g2v: 0.0627 (0.0628)  time: 0.1117  data: 0.0180  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16836834
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [73]  [  0/187]  eta: 0:10:08  lr: 0.0001  samples/s: 896.274  loss: 0.0692 (0.0692)  loss_g1v: 0.0692 (0.0692)  loss_g2v: 0.0159 (0.0159)  time: 3.2541  data: 2.9683  max mem: 24715
+Epoch: [73]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 986.307  loss: 0.0696 (0.0695)  loss_g1v: 0.0696 (0.0695)  loss_g2v: 0.0159 (0.0161)  time: 0.2765  data: 0.0004  max mem: 24715
+Epoch: [73]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 990.915  loss: 0.0689 (0.0695)  loss_g1v: 0.0689 (0.0695)  loss_g2v: 0.0159 (0.0160)  time: 0.2729  data: 0.0004  max mem: 24715
+Epoch: [73]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 988.033  loss: 0.0694 (0.0694)  loss_g1v: 0.0694 (0.0694)  loss_g2v: 0.0161 (0.0161)  time: 0.2681  data: 0.0004  max mem: 24715
+Epoch: [73] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:35  loss: 0.1663 (0.1663)  loss_g1v: 0.1663 (0.1663)  loss_g2v: 0.0624 (0.0624)  time: 3.9587  data: 3.8687  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1655 (0.1654)  loss_g1v: 0.1655 (0.1654)  loss_g2v: 0.0613 (0.0612)  time: 0.1067  data: 0.0074  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16547303
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [74]  [  0/187]  eta: 0:11:30  lr: 0.0001  samples/s: 856.660  loss: 0.0683 (0.0683)  loss_g1v: 0.0683 (0.0683)  loss_g2v: 0.0155 (0.0155)  time: 3.6921  data: 3.3931  max mem: 24715
+Epoch: [74]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 919.602  loss: 0.0696 (0.0691)  loss_g1v: 0.0696 (0.0691)  loss_g2v: 0.0162 (0.0160)  time: 0.2826  data: 0.0005  max mem: 24715
+Epoch: [74]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 989.065  loss: 0.0688 (0.0690)  loss_g1v: 0.0688 (0.0690)  loss_g2v: 0.0159 (0.0159)  time: 0.2721  data: 0.0005  max mem: 24715
+Epoch: [74]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.337  loss: 0.0694 (0.0692)  loss_g1v: 0.0694 (0.0692)  loss_g2v: 0.0163 (0.0160)  time: 0.2822  data: 0.0005  max mem: 24715
+Epoch: [74] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:15  loss: 0.1671 (0.1671)  loss_g1v: 0.1671 (0.1671)  loss_g2v: 0.0629 (0.0629)  time: 3.1466  data: 3.0566  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1682 (0.1681)  loss_g1v: 0.1682 (0.1681)  loss_g2v: 0.0638 (0.0638)  time: 0.1773  data: 0.0785  max mem: 24715
+Test: Total time: 0:00:07
+ * Loss 0.16809380
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [75]  [  0/187]  eta: 0:09:03  lr: 0.0001  samples/s: 900.064  loss: 0.0682 (0.0682)  loss_g1v: 0.0682 (0.0682)  loss_g2v: 0.0157 (0.0157)  time: 2.9089  data: 2.6241  max mem: 24715
+Epoch: [75]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 991.203  loss: 0.0686 (0.0687)  loss_g1v: 0.0686 (0.0687)  loss_g2v: 0.0157 (0.0158)  time: 0.2890  data: 0.0004  max mem: 24715
+Epoch: [75]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 738.839  loss: 0.0685 (0.0689)  loss_g1v: 0.0685 (0.0689)  loss_g2v: 0.0159 (0.0159)  time: 0.2748  data: 0.0005  max mem: 24715
+Epoch: [75]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.201  loss: 0.0692 (0.0690)  loss_g1v: 0.0692 (0.0690)  loss_g2v: 0.0162 (0.0159)  time: 0.2745  data: 0.0004  max mem: 24715
+Epoch: [75] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:17  loss: 0.1625 (0.1625)  loss_g1v: 0.1625 (0.1625)  loss_g2v: 0.0606 (0.0606)  time: 3.2492  data: 3.1592  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1628 (0.1634)  loss_g1v: 0.1628 (0.1634)  loss_g2v: 0.0592 (0.0598)  time: 0.1536  data: 0.0596  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16368150
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [76]  [  0/187]  eta: 0:09:28  lr: 0.0001  samples/s: 935.580  loss: 0.0683 (0.0683)  loss_g1v: 0.0683 (0.0683)  loss_g2v: 0.0156 (0.0156)  time: 3.0414  data: 2.7675  max mem: 24715
+Epoch: [76]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 989.628  loss: 0.0677 (0.0681)  loss_g1v: 0.0677 (0.0681)  loss_g2v: 0.0155 (0.0157)  time: 0.2795  data: 0.0005  max mem: 24715
+Epoch: [76]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.211  loss: 0.0688 (0.0685)  loss_g1v: 0.0688 (0.0685)  loss_g2v: 0.0159 (0.0158)  time: 0.2850  data: 0.0005  max mem: 24715
+Epoch: [76]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 890.822  loss: 0.0691 (0.0684)  loss_g1v: 0.0691 (0.0684)  loss_g2v: 0.0161 (0.0158)  time: 0.2695  data: 0.0005  max mem: 24715
+Epoch: [76] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:51  loss: 0.1673 (0.1673)  loss_g1v: 0.1673 (0.1673)  loss_g2v: 0.0623 (0.0623)  time: 2.1523  data: 2.0624  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1712 (0.1708)  loss_g1v: 0.1712 (0.1708)  loss_g2v: 0.0658 (0.0655)  time: 0.1977  data: 0.1022  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17063133
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [77]  [  0/187]  eta: 0:11:02  lr: 0.0001  samples/s: 910.902  loss: 0.0669 (0.0669)  loss_g1v: 0.0669 (0.0669)  loss_g2v: 0.0150 (0.0150)  time: 3.5439  data: 3.2626  max mem: 24715
+Epoch: [77]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 988.376  loss: 0.0677 (0.0678)  loss_g1v: 0.0677 (0.0678)  loss_g2v: 0.0155 (0.0156)  time: 0.2686  data: 0.0004  max mem: 24715
+Epoch: [77]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 879.337  loss: 0.0684 (0.0681)  loss_g1v: 0.0684 (0.0681)  loss_g2v: 0.0157 (0.0157)  time: 0.2779  data: 0.0004  max mem: 24715
+Epoch: [77]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.694  loss: 0.0682 (0.0683)  loss_g1v: 0.0682 (0.0683)  loss_g2v: 0.0159 (0.0158)  time: 0.2687  data: 0.0005  max mem: 24715
+Epoch: [77] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:48  loss: 0.1655 (0.1655)  loss_g1v: 0.1655 (0.1655)  loss_g2v: 0.0616 (0.0616)  time: 2.0213  data: 1.9313  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1680 (0.1680)  loss_g1v: 0.1680 (0.1680)  loss_g2v: 0.0635 (0.0640)  time: 0.2085  data: 0.1092  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16796779
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [78]  [  0/187]  eta: 0:11:15  lr: 0.0001  samples/s: 921.918  loss: 0.0682 (0.0682)  loss_g1v: 0.0682 (0.0682)  loss_g2v: 0.0157 (0.0157)  time: 3.6133  data: 3.3354  max mem: 24715
+Epoch: [78]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 989.595  loss: 0.0682 (0.0683)  loss_g1v: 0.0682 (0.0683)  loss_g2v: 0.0157 (0.0157)  time: 0.2700  data: 0.0005  max mem: 24715
+Epoch: [78]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.043  loss: 0.0673 (0.0680)  loss_g1v: 0.0673 (0.0680)  loss_g2v: 0.0155 (0.0156)  time: 0.2717  data: 0.0036  max mem: 24715
+Epoch: [78]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.607  loss: 0.0681 (0.0680)  loss_g1v: 0.0681 (0.0680)  loss_g2v: 0.0157 (0.0156)  time: 0.2774  data: 0.0005  max mem: 24715
+Epoch: [78] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:48  loss: 0.1686 (0.1686)  loss_g1v: 0.1686 (0.1686)  loss_g2v: 0.0645 (0.0645)  time: 2.0235  data: 1.9334  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1648 (0.1660)  loss_g1v: 0.1648 (0.1660)  loss_g2v: 0.0616 (0.0621)  time: 0.2063  data: 0.1123  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16630399
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [79]  [  0/187]  eta: 0:11:23  lr: 0.0001  samples/s: 820.176  loss: 0.0659 (0.0659)  loss_g1v: 0.0659 (0.0659)  loss_g2v: 0.0154 (0.0154)  time: 3.6533  data: 3.3410  max mem: 24715
+Epoch: [79]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 989.133  loss: 0.0685 (0.0679)  loss_g1v: 0.0685 (0.0679)  loss_g2v: 0.0158 (0.0157)  time: 0.2775  data: 0.0004  max mem: 24715
+Epoch: [79]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 900.557  loss: 0.0684 (0.0679)  loss_g1v: 0.0684 (0.0679)  loss_g2v: 0.0156 (0.0156)  time: 0.2748  data: 0.0005  max mem: 24715
+Epoch: [79]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.682  loss: 0.0678 (0.0679)  loss_g1v: 0.0678 (0.0679)  loss_g2v: 0.0154 (0.0156)  time: 0.2869  data: 0.0004  max mem: 24715
+Epoch: [79] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:04  loss: 0.1626 (0.1626)  loss_g1v: 0.1626 (0.1626)  loss_g2v: 0.0588 (0.0588)  time: 2.6952  data: 2.6052  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1657 (0.1654)  loss_g1v: 0.1657 (0.1654)  loss_g2v: 0.0622 (0.0619)  time: 0.1948  data: 0.0954  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16534128
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [80]  [  0/187]  eta: 0:12:06  lr: 0.0001  samples/s: 912.320  loss: 0.0652 (0.0652)  loss_g1v: 0.0652 (0.0652)  loss_g2v: 0.0149 (0.0149)  time: 3.8840  data: 3.6031  max mem: 24715
+Epoch: [80]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 817.454  loss: 0.0679 (0.0673)  loss_g1v: 0.0679 (0.0673)  loss_g2v: 0.0156 (0.0155)  time: 0.2736  data: 0.0005  max mem: 24715
+Epoch: [80]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 731.377  loss: 0.0670 (0.0674)  loss_g1v: 0.0670 (0.0674)  loss_g2v: 0.0155 (0.0155)  time: 0.2820  data: 0.0004  max mem: 24715
+Epoch: [80]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.741  loss: 0.0681 (0.0674)  loss_g1v: 0.0681 (0.0674)  loss_g2v: 0.0156 (0.0155)  time: 0.2908  data: 0.0004  max mem: 24715
+Epoch: [80] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1737 (0.1737)  loss_g1v: 0.1737 (0.1737)  loss_g2v: 0.0658 (0.0658)  time: 2.1739  data: 2.0840  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1724 (0.1724)  loss_g1v: 0.1724 (0.1724)  loss_g2v: 0.0645 (0.0643)  time: 0.2008  data: 0.1079  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17225313
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [81]  [  0/187]  eta: 0:09:52  lr: 0.0001  samples/s: 711.143  loss: 0.0663 (0.0663)  loss_g1v: 0.0663 (0.0663)  loss_g2v: 0.0152 (0.0152)  time: 3.1682  data: 2.8080  max mem: 24715
+Epoch: [81]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 990.235  loss: 0.0668 (0.0674)  loss_g1v: 0.0668 (0.0674)  loss_g2v: 0.0154 (0.0155)  time: 0.2712  data: 0.0005  max mem: 24715
+Epoch: [81]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 933.017  loss: 0.0672 (0.0673)  loss_g1v: 0.0672 (0.0673)  loss_g2v: 0.0154 (0.0155)  time: 0.2812  data: 0.0005  max mem: 24715
+Epoch: [81]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 892.412  loss: 0.0671 (0.0673)  loss_g1v: 0.0671 (0.0673)  loss_g2v: 0.0153 (0.0155)  time: 0.2804  data: 0.0005  max mem: 24715
+Epoch: [81] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:16  loss: 0.1720 (0.1720)  loss_g1v: 0.1720 (0.1720)  loss_g2v: 0.0664 (0.0664)  time: 3.1706  data: 3.0806  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1694 (0.1693)  loss_g1v: 0.1694 (0.1693)  loss_g2v: 0.0640 (0.0644)  time: 0.1686  data: 0.0704  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16921266
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [82]  [  0/187]  eta: 0:09:03  lr: 0.0001  samples/s: 908.124  loss: 0.0642 (0.0642)  loss_g1v: 0.0642 (0.0642)  loss_g2v: 0.0149 (0.0149)  time: 2.9039  data: 2.6218  max mem: 24715
+Epoch: [82]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.513  loss: 0.0665 (0.0665)  loss_g1v: 0.0665 (0.0665)  loss_g2v: 0.0153 (0.0151)  time: 0.2827  data: 0.0005  max mem: 24715
+Epoch: [82]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 796.134  loss: 0.0666 (0.0664)  loss_g1v: 0.0666 (0.0664)  loss_g2v: 0.0152 (0.0151)  time: 0.2860  data: 0.0034  max mem: 24715
+Epoch: [82]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 988.613  loss: 0.0673 (0.0665)  loss_g1v: 0.0673 (0.0665)  loss_g2v: 0.0154 (0.0152)  time: 0.2632  data: 0.0005  max mem: 24715
+Epoch: [82] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1664 (0.1664)  loss_g1v: 0.1664 (0.1664)  loss_g2v: 0.0613 (0.0613)  time: 1.9929  data: 1.9029  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1659 (0.1664)  loss_g1v: 0.1659 (0.1664)  loss_g2v: 0.0616 (0.0618)  time: 0.2176  data: 0.1216  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16639419
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [83]  [  0/187]  eta: 0:10:52  lr: 0.0001  samples/s: 886.497  loss: 0.0666 (0.0666)  loss_g1v: 0.0666 (0.0666)  loss_g2v: 0.0155 (0.0155)  time: 3.4898  data: 3.2008  max mem: 24715
+Epoch: [83]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 990.678  loss: 0.0666 (0.0670)  loss_g1v: 0.0666 (0.0670)  loss_g2v: 0.0152 (0.0153)  time: 0.2847  data: 0.0005  max mem: 24715
+Epoch: [83]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.031  loss: 0.0660 (0.0669)  loss_g1v: 0.0660 (0.0669)  loss_g2v: 0.0152 (0.0153)  time: 0.2740  data: 0.0005  max mem: 24715
+Epoch: [83]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 955.572  loss: 0.0668 (0.0671)  loss_g1v: 0.0668 (0.0671)  loss_g2v: 0.0153 (0.0153)  time: 0.2730  data: 0.0005  max mem: 24715
+Epoch: [83] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:58  loss: 0.1628 (0.1628)  loss_g1v: 0.1628 (0.1628)  loss_g2v: 0.0612 (0.0612)  time: 2.4416  data: 2.3518  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1646 (0.1650)  loss_g1v: 0.1646 (0.1650)  loss_g2v: 0.0607 (0.0611)  time: 0.1914  data: 0.0940  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16522554
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [84]  [  0/187]  eta: 0:07:27  lr: 0.0001  samples/s: 899.904  loss: 0.0647 (0.0647)  loss_g1v: 0.0647 (0.0647)  loss_g2v: 0.0148 (0.0148)  time: 2.3936  data: 2.1089  max mem: 24715
+Epoch: [84]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 814.206  loss: 0.0670 (0.0665)  loss_g1v: 0.0670 (0.0665)  loss_g2v: 0.0153 (0.0152)  time: 0.2646  data: 0.0004  max mem: 24715
+Epoch: [84]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.046  loss: 0.0653 (0.0663)  loss_g1v: 0.0653 (0.0663)  loss_g2v: 0.0149 (0.0152)  time: 0.2689  data: 0.0004  max mem: 24715
+Epoch: [84]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 990.557  loss: 0.0666 (0.0663)  loss_g1v: 0.0666 (0.0663)  loss_g2v: 0.0153 (0.0152)  time: 0.2697  data: 0.0005  max mem: 24715
+Epoch: [84] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:03  loss: 0.1684 (0.1684)  loss_g1v: 0.1684 (0.1684)  loss_g2v: 0.0639 (0.0639)  time: 2.6368  data: 2.5468  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1656 (0.1655)  loss_g1v: 0.1656 (0.1655)  loss_g2v: 0.0617 (0.0616)  time: 0.1742  data: 0.0813  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16561124
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [85]  [  0/187]  eta: 0:10:00  lr: 0.0001  samples/s: 603.591  loss: 0.0648 (0.0648)  loss_g1v: 0.0648 (0.0648)  loss_g2v: 0.0146 (0.0146)  time: 3.2134  data: 2.7890  max mem: 24715
+Epoch: [85]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 859.489  loss: 0.0650 (0.0655)  loss_g1v: 0.0650 (0.0655)  loss_g2v: 0.0147 (0.0150)  time: 0.2871  data: 0.0005  max mem: 24715
+Epoch: [85]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 833.434  loss: 0.0652 (0.0656)  loss_g1v: 0.0652 (0.0656)  loss_g2v: 0.0148 (0.0150)  time: 0.2705  data: 0.0006  max mem: 24715
+Epoch: [85]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.844  loss: 0.0662 (0.0658)  loss_g1v: 0.0662 (0.0658)  loss_g2v: 0.0151 (0.0151)  time: 0.2673  data: 0.0005  max mem: 24715
+Epoch: [85] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:27  loss: 0.1637 (0.1637)  loss_g1v: 0.1637 (0.1637)  loss_g2v: 0.0600 (0.0600)  time: 3.6657  data: 3.5728  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1662 (0.1662)  loss_g1v: 0.1662 (0.1662)  loss_g2v: 0.0628 (0.0627)  time: 0.1332  data: 0.0342  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16634213
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [86]  [  0/187]  eta: 0:09:38  lr: 0.0001  samples/s: 898.526  loss: 0.0643 (0.0643)  loss_g1v: 0.0643 (0.0643)  loss_g2v: 0.0143 (0.0143)  time: 3.0940  data: 2.8089  max mem: 24715
+Epoch: [86]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 888.684  loss: 0.0656 (0.0658)  loss_g1v: 0.0656 (0.0658)  loss_g2v: 0.0150 (0.0150)  time: 0.2739  data: 0.0004  max mem: 24715
+Epoch: [86]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 863.488  loss: 0.0651 (0.0657)  loss_g1v: 0.0651 (0.0657)  loss_g2v: 0.0148 (0.0150)  time: 0.2874  data: 0.0004  max mem: 24715
+Epoch: [86]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 884.949  loss: 0.0656 (0.0658)  loss_g1v: 0.0656 (0.0658)  loss_g2v: 0.0149 (0.0150)  time: 0.2778  data: 0.0004  max mem: 24715
+Epoch: [86] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:17  loss: 0.1650 (0.1650)  loss_g1v: 0.1650 (0.1650)  loss_g2v: 0.0610 (0.0610)  time: 3.2499  data: 3.1601  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1649 (0.1649)  loss_g1v: 0.1649 (0.1649)  loss_g2v: 0.0613 (0.0617)  time: 0.1545  data: 0.0615  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16479701
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [87]  [  0/187]  eta: 0:08:50  lr: 0.0001  samples/s: 889.741  loss: 0.0658 (0.0658)  loss_g1v: 0.0658 (0.0658)  loss_g2v: 0.0151 (0.0151)  time: 2.8368  data: 2.5488  max mem: 24715
+Epoch: [87]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 788.975  loss: 0.0651 (0.0655)  loss_g1v: 0.0651 (0.0655)  loss_g2v: 0.0148 (0.0149)  time: 0.2903  data: 0.0035  max mem: 24715
+Epoch: [87]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 944.425  loss: 0.0658 (0.0654)  loss_g1v: 0.0658 (0.0654)  loss_g2v: 0.0149 (0.0149)  time: 0.2747  data: 0.0005  max mem: 24715
+Epoch: [87]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 781.315  loss: 0.0658 (0.0657)  loss_g1v: 0.0658 (0.0657)  loss_g2v: 0.0150 (0.0150)  time: 0.2894  data: 0.0005  max mem: 24715
+Epoch: [87] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:01  loss: 0.1635 (0.1635)  loss_g1v: 0.1635 (0.1635)  loss_g2v: 0.0601 (0.0601)  time: 2.5585  data: 2.4685  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1648 (0.1652)  loss_g1v: 0.1648 (0.1652)  loss_g2v: 0.0615 (0.0617)  time: 0.1765  data: 0.0764  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16483922
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [88]  [  0/187]  eta: 0:09:23  lr: 0.0001  samples/s: 942.541  loss: 0.0660 (0.0660)  loss_g1v: 0.0660 (0.0660)  loss_g2v: 0.0151 (0.0151)  time: 3.0141  data: 2.7423  max mem: 24715
+Epoch: [88]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 991.394  loss: 0.0649 (0.0650)  loss_g1v: 0.0649 (0.0650)  loss_g2v: 0.0150 (0.0148)  time: 0.2742  data: 0.0005  max mem: 24715
+Epoch: [88]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 988.567  loss: 0.0647 (0.0651)  loss_g1v: 0.0647 (0.0651)  loss_g2v: 0.0148 (0.0149)  time: 0.2687  data: 0.0004  max mem: 24715
+Epoch: [88]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 873.722  loss: 0.0641 (0.0650)  loss_g1v: 0.0641 (0.0650)  loss_g2v: 0.0146 (0.0148)  time: 0.2887  data: 0.0004  max mem: 24715
+Epoch: [88] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:31  loss: 0.1679 (0.1679)  loss_g1v: 0.1679 (0.1679)  loss_g2v: 0.0630 (0.0630)  time: 3.8085  data: 3.7187  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1679 (0.1680)  loss_g1v: 0.1679 (0.1680)  loss_g2v: 0.0636 (0.0636)  time: 0.1159  data: 0.0200  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16801614
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [89]  [  0/187]  eta: 0:12:29  lr: 0.0001  samples/s: 893.925  loss: 0.0641 (0.0641)  loss_g1v: 0.0641 (0.0641)  loss_g2v: 0.0145 (0.0145)  time: 4.0058  data: 3.7193  max mem: 24715
+Epoch: [89]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 983.810  loss: 0.0640 (0.0644)  loss_g1v: 0.0640 (0.0644)  loss_g2v: 0.0146 (0.0147)  time: 0.2700  data: 0.0005  max mem: 24715
+Epoch: [89]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.197  loss: 0.0659 (0.0647)  loss_g1v: 0.0659 (0.0647)  loss_g2v: 0.0149 (0.0147)  time: 0.2838  data: 0.0005  max mem: 24715
+Epoch: [89]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 979.772  loss: 0.0658 (0.0649)  loss_g1v: 0.0658 (0.0649)  loss_g2v: 0.0150 (0.0147)  time: 0.2815  data: 0.0005  max mem: 24715
+Epoch: [89] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:51  loss: 0.1682 (0.1682)  loss_g1v: 0.1682 (0.1682)  loss_g2v: 0.0639 (0.0639)  time: 2.1587  data: 2.0683  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1669 (0.1671)  loss_g1v: 0.1669 (0.1671)  loss_g2v: 0.0629 (0.0632)  time: 0.1914  data: 0.0888  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16725666
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [90]  [  0/187]  eta: 0:11:22  lr: 0.0001  samples/s: 907.237  loss: 0.0637 (0.0637)  loss_g1v: 0.0637 (0.0637)  loss_g2v: 0.0146 (0.0146)  time: 3.6483  data: 3.3659  max mem: 24715
+Epoch: [90]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 989.276  loss: 0.0652 (0.0651)  loss_g1v: 0.0652 (0.0651)  loss_g2v: 0.0149 (0.0148)  time: 0.2785  data: 0.0004  max mem: 24715
+Epoch: [90]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.399  loss: 0.0644 (0.0648)  loss_g1v: 0.0644 (0.0648)  loss_g2v: 0.0148 (0.0148)  time: 0.2891  data: 0.0005  max mem: 24715
+Epoch: [90]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 931.280  loss: 0.0648 (0.0649)  loss_g1v: 0.0648 (0.0649)  loss_g2v: 0.0147 (0.0148)  time: 0.2728  data: 0.0004  max mem: 24715
+Epoch: [90] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:34  loss: 0.1719 (0.1719)  loss_g1v: 0.1719 (0.1719)  loss_g2v: 0.0649 (0.0649)  time: 3.9187  data: 3.8288  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1674 (0.1683)  loss_g1v: 0.1674 (0.1683)  loss_g2v: 0.0631 (0.0634)  time: 0.1083  data: 0.0118  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16825367
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [91]  [  0/187]  eta: 0:09:59  lr: 0.0001  samples/s: 794.380  loss: 0.0652 (0.0652)  loss_g1v: 0.0652 (0.0652)  loss_g2v: 0.0151 (0.0151)  time: 3.2044  data: 2.8820  max mem: 24715
+Epoch: [91]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 782.477  loss: 0.0635 (0.0641)  loss_g1v: 0.0635 (0.0641)  loss_g2v: 0.0145 (0.0146)  time: 0.2758  data: 0.0006  max mem: 24715
+Epoch: [91]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 984.912  loss: 0.0637 (0.0643)  loss_g1v: 0.0637 (0.0643)  loss_g2v: 0.0145 (0.0146)  time: 0.2675  data: 0.0005  max mem: 24715
+Epoch: [91]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 991.286  loss: 0.0640 (0.0642)  loss_g1v: 0.0640 (0.0642)  loss_g2v: 0.0146 (0.0146)  time: 0.2812  data: 0.0005  max mem: 24715
+Epoch: [91] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:10  loss: 0.1706 (0.1706)  loss_g1v: 0.1706 (0.1706)  loss_g2v: 0.0644 (0.0644)  time: 2.9562  data: 2.8662  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1714 (0.1718)  loss_g1v: 0.1714 (0.1718)  loss_g2v: 0.0659 (0.0661)  time: 0.1540  data: 0.0583  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17210028
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [92]  [  0/187]  eta: 0:11:58  lr: 0.0001  samples/s: 903.659  loss: 0.0643 (0.0643)  loss_g1v: 0.0643 (0.0643)  loss_g2v: 0.0143 (0.0143)  time: 3.8403  data: 3.5568  max mem: 24715
+Epoch: [92]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.170  loss: 0.0633 (0.0637)  loss_g1v: 0.0633 (0.0637)  loss_g2v: 0.0144 (0.0145)  time: 0.2685  data: 0.0004  max mem: 24715
+Epoch: [92]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 973.692  loss: 0.0635 (0.0640)  loss_g1v: 0.0635 (0.0640)  loss_g2v: 0.0144 (0.0145)  time: 0.2834  data: 0.0004  max mem: 24715
+Epoch: [92]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 842.074  loss: 0.0650 (0.0641)  loss_g1v: 0.0650 (0.0641)  loss_g2v: 0.0147 (0.0146)  time: 0.2730  data: 0.0004  max mem: 24715
+Epoch: [92] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:11  loss: 0.1695 (0.1695)  loss_g1v: 0.1695 (0.1695)  loss_g2v: 0.0637 (0.0637)  time: 2.9746  data: 2.8847  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1671 (0.1675)  loss_g1v: 0.1671 (0.1675)  loss_g2v: 0.0633 (0.0635)  time: 0.1570  data: 0.0642  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16740329
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [93]  [  0/187]  eta: 0:10:32  lr: 0.0001  samples/s: 904.000  loss: 0.0633 (0.0633)  loss_g1v: 0.0633 (0.0633)  loss_g2v: 0.0142 (0.0142)  time: 3.3836  data: 3.1002  max mem: 24715
+Epoch: [93]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 991.131  loss: 0.0636 (0.0636)  loss_g1v: 0.0636 (0.0636)  loss_g2v: 0.0143 (0.0143)  time: 0.2794  data: 0.0005  max mem: 24715
+Epoch: [93]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.548  loss: 0.0649 (0.0640)  loss_g1v: 0.0649 (0.0640)  loss_g2v: 0.0147 (0.0145)  time: 0.2686  data: 0.0005  max mem: 24715
+Epoch: [93]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.764  loss: 0.0638 (0.0642)  loss_g1v: 0.0638 (0.0642)  loss_g2v: 0.0145 (0.0146)  time: 0.2899  data: 0.0004  max mem: 24715
+Epoch: [93] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:06  loss: 0.1650 (0.1650)  loss_g1v: 0.1650 (0.1650)  loss_g2v: 0.0613 (0.0613)  time: 2.7603  data: 2.6703  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1656 (0.1654)  loss_g1v: 0.1656 (0.1654)  loss_g2v: 0.0615 (0.0617)  time: 0.1713  data: 0.0734  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16569470
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [94]  [  0/187]  eta: 0:06:46  lr: 0.0001  samples/s: 883.675  loss: 0.0637 (0.0637)  loss_g1v: 0.0637 (0.0637)  loss_g2v: 0.0143 (0.0143)  time: 2.1730  data: 1.8832  max mem: 24715
+Epoch: [94]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 989.602  loss: 0.0636 (0.0633)  loss_g1v: 0.0636 (0.0633)  loss_g2v: 0.0145 (0.0143)  time: 0.2859  data: 0.0005  max mem: 24715
+Epoch: [94]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.639  loss: 0.0632 (0.0636)  loss_g1v: 0.0632 (0.0636)  loss_g2v: 0.0144 (0.0144)  time: 0.2674  data: 0.0005  max mem: 24715
+Epoch: [94]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.931  loss: 0.0624 (0.0634)  loss_g1v: 0.0624 (0.0634)  loss_g2v: 0.0143 (0.0144)  time: 0.2871  data: 0.0004  max mem: 24715
+Epoch: [94] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1655 (0.1655)  loss_g1v: 0.1655 (0.1655)  loss_g2v: 0.0610 (0.0610)  time: 1.9614  data: 1.8710  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1670 (0.1668)  loss_g1v: 0.1670 (0.1668)  loss_g2v: 0.0628 (0.0627)  time: 0.1963  data: 0.0936  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16663468
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [95]  [  0/187]  eta: 0:06:46  lr: 0.0001  samples/s: 859.157  loss: 0.0679 (0.0679)  loss_g1v: 0.0679 (0.0679)  loss_g2v: 0.0152 (0.0152)  time: 2.1717  data: 1.8736  max mem: 24715
+Epoch: [95]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 846.593  loss: 0.0633 (0.0633)  loss_g1v: 0.0633 (0.0633)  loss_g2v: 0.0144 (0.0143)  time: 0.2843  data: 0.0004  max mem: 24715
+Epoch: [95]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.709  loss: 0.0625 (0.0633)  loss_g1v: 0.0625 (0.0633)  loss_g2v: 0.0142 (0.0144)  time: 0.2688  data: 0.0004  max mem: 24715
+Epoch: [95]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 906.208  loss: 0.0639 (0.0635)  loss_g1v: 0.0639 (0.0635)  loss_g2v: 0.0146 (0.0144)  time: 0.2810  data: 0.0004  max mem: 24715
+Epoch: [95] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:09  loss: 0.1698 (0.1698)  loss_g1v: 0.1698 (0.1698)  loss_g2v: 0.0648 (0.0648)  time: 2.8788  data: 2.7884  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1670 (0.1671)  loss_g1v: 0.1670 (0.1671)  loss_g2v: 0.0632 (0.0631)  time: 0.1854  data: 0.0923  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16703272
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [96]  [  0/187]  eta: 0:12:59  lr: 0.0001  samples/s: 896.090  loss: 0.0623 (0.0623)  loss_g1v: 0.0623 (0.0623)  loss_g2v: 0.0139 (0.0139)  time: 4.1669  data: 3.8811  max mem: 24715
+Epoch: [96]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 984.318  loss: 0.0625 (0.0626)  loss_g1v: 0.0625 (0.0626)  loss_g2v: 0.0141 (0.0142)  time: 0.2731  data: 0.0006  max mem: 24715
+Epoch: [96]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 724.862  loss: 0.0626 (0.0626)  loss_g1v: 0.0626 (0.0626)  loss_g2v: 0.0142 (0.0142)  time: 0.2801  data: 0.0004  max mem: 24715
+Epoch: [96]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 835.928  loss: 0.0634 (0.0629)  loss_g1v: 0.0634 (0.0629)  loss_g2v: 0.0143 (0.0142)  time: 0.2886  data: 0.0005  max mem: 24715
+Epoch: [96] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:00:48  loss: 0.1657 (0.1657)  loss_g1v: 0.1657 (0.1657)  loss_g2v: 0.0617 (0.0617)  time: 2.0031  data: 1.9134  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1655 (0.1655)  loss_g1v: 0.1655 (0.1655)  loss_g2v: 0.0615 (0.0617)  time: 0.2142  data: 0.1200  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16542020
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [97]  [  0/187]  eta: 0:09:30  lr: 0.0001  samples/s: 896.332  loss: 0.0646 (0.0646)  loss_g1v: 0.0646 (0.0646)  loss_g2v: 0.0147 (0.0147)  time: 3.0490  data: 2.7631  max mem: 24715
+Epoch: [97]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 863.803  loss: 0.0619 (0.0625)  loss_g1v: 0.0619 (0.0625)  loss_g2v: 0.0140 (0.0141)  time: 0.2876  data: 0.0003  max mem: 24715
+Epoch: [97]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.465  loss: 0.0624 (0.0624)  loss_g1v: 0.0624 (0.0624)  loss_g2v: 0.0141 (0.0141)  time: 0.2899  data: 0.0005  max mem: 24715
+Epoch: [97]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 872.414  loss: 0.0625 (0.0624)  loss_g1v: 0.0625 (0.0624)  loss_g2v: 0.0142 (0.0142)  time: 0.2885  data: 0.0004  max mem: 24715
+Epoch: [97] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:18  loss: 0.1675 (0.1675)  loss_g1v: 0.1675 (0.1675)  loss_g2v: 0.0620 (0.0620)  time: 3.2821  data: 3.1922  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1649 (0.1651)  loss_g1v: 0.1649 (0.1651)  loss_g2v: 0.0615 (0.0617)  time: 0.1463  data: 0.0464  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16528197
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [98]  [  0/187]  eta: 0:08:52  lr: 0.0001  samples/s: 924.734  loss: 0.0615 (0.0615)  loss_g1v: 0.0615 (0.0615)  loss_g2v: 0.0139 (0.0139)  time: 2.8465  data: 2.5694  max mem: 24715
+Epoch: [98]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 829.461  loss: 0.0631 (0.0627)  loss_g1v: 0.0631 (0.0627)  loss_g2v: 0.0144 (0.0142)  time: 0.2717  data: 0.0005  max mem: 24715
+Epoch: [98]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.106  loss: 0.0623 (0.0627)  loss_g1v: 0.0623 (0.0627)  loss_g2v: 0.0142 (0.0142)  time: 0.2680  data: 0.0005  max mem: 24715
+Epoch: [98]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.579  loss: 0.0623 (0.0626)  loss_g1v: 0.0623 (0.0626)  loss_g2v: 0.0140 (0.0142)  time: 0.2789  data: 0.0005  max mem: 24715
+Epoch: [98] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:08  loss: 0.1682 (0.1682)  loss_g1v: 0.1682 (0.1682)  loss_g2v: 0.0641 (0.0641)  time: 2.8512  data: 2.7614  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1679 (0.1679)  loss_g1v: 0.1679 (0.1679)  loss_g2v: 0.0630 (0.0638)  time: 0.1605  data: 0.0653  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16772642
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [99]  [  0/187]  eta: 0:09:07  lr: 0.0001  samples/s: 903.236  loss: 0.0639 (0.0639)  loss_g1v: 0.0639 (0.0639)  loss_g2v: 0.0150 (0.0150)  time: 2.9286  data: 2.6449  max mem: 24715
+Epoch: [99]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 987.102  loss: 0.0623 (0.0624)  loss_g1v: 0.0623 (0.0624)  loss_g2v: 0.0141 (0.0141)  time: 0.2765  data: 0.0004  max mem: 24715
+Epoch: [99]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.449  loss: 0.0616 (0.0621)  loss_g1v: 0.0616 (0.0621)  loss_g2v: 0.0140 (0.0140)  time: 0.2674  data: 0.0004  max mem: 24715
+Epoch: [99]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 796.222  loss: 0.0625 (0.0623)  loss_g1v: 0.0625 (0.0623)  loss_g2v: 0.0142 (0.0141)  time: 0.2714  data: 0.0004  max mem: 24715
+Epoch: [99] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:00  loss: 0.1693 (0.1693)  loss_g1v: 0.1693 (0.1693)  loss_g2v: 0.0638 (0.0638)  time: 2.5382  data: 2.4482  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1666 (0.1672)  loss_g1v: 0.1666 (0.1672)  loss_g2v: 0.0621 (0.0623)  time: 0.1678  data: 0.0706  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16708046
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [100]  [  0/187]  eta: 0:09:10  lr: 0.0001  samples/s: 893.624  loss: 0.0619 (0.0619)  loss_g1v: 0.0619 (0.0619)  loss_g2v: 0.0139 (0.0139)  time: 2.9430  data: 2.6563  max mem: 24715
+Epoch: [100]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 946.755  loss: 0.0619 (0.0624)  loss_g1v: 0.0619 (0.0624)  loss_g2v: 0.0141 (0.0141)  time: 0.2772  data: 0.0005  max mem: 24715
+Epoch: [100]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 988.652  loss: 0.0615 (0.0622)  loss_g1v: 0.0615 (0.0622)  loss_g2v: 0.0139 (0.0141)  time: 0.2883  data: 0.0004  max mem: 24715
+Epoch: [100]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.488  loss: 0.0616 (0.0621)  loss_g1v: 0.0616 (0.0621)  loss_g2v: 0.0142 (0.0140)  time: 0.2739  data: 0.0005  max mem: 24715
+Epoch: [100] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:07  loss: 0.1655 (0.1655)  loss_g1v: 0.1655 (0.1655)  loss_g2v: 0.0637 (0.0637)  time: 2.8066  data: 2.7160  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1659 (0.1657)  loss_g1v: 0.1659 (0.1657)  loss_g2v: 0.0623 (0.0621)  time: 0.1575  data: 0.0601  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16558817
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [101]  [  0/187]  eta: 0:09:53  lr: 0.0001  samples/s: 902.402  loss: 0.0597 (0.0597)  loss_g1v: 0.0597 (0.0597)  loss_g2v: 0.0135 (0.0135)  time: 3.1735  data: 2.8896  max mem: 24715
+Epoch: [101]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 758.531  loss: 0.0619 (0.0619)  loss_g1v: 0.0619 (0.0619)  loss_g2v: 0.0139 (0.0140)  time: 0.2685  data: 0.0005  max mem: 24715
+Epoch: [101]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 837.587  loss: 0.0610 (0.0618)  loss_g1v: 0.0610 (0.0618)  loss_g2v: 0.0139 (0.0140)  time: 0.2746  data: 0.0004  max mem: 24715
+Epoch: [101]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.777  loss: 0.0619 (0.0619)  loss_g1v: 0.0619 (0.0619)  loss_g2v: 0.0140 (0.0140)  time: 0.2837  data: 0.0004  max mem: 24715
+Epoch: [101] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:07  loss: 0.1686 (0.1686)  loss_g1v: 0.1686 (0.1686)  loss_g2v: 0.0647 (0.0647)  time: 2.8323  data: 2.7424  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1718 (0.1712)  loss_g1v: 0.1718 (0.1712)  loss_g2v: 0.0659 (0.0655)  time: 0.1670  data: 0.0745  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17101522
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [102]  [  0/187]  eta: 0:08:32  lr: 0.0001  samples/s: 916.242  loss: 0.0615 (0.0615)  loss_g1v: 0.0615 (0.0615)  loss_g2v: 0.0137 (0.0137)  time: 2.7396  data: 2.4600  max mem: 24715
+Epoch: [102]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 991.267  loss: 0.0619 (0.0620)  loss_g1v: 0.0619 (0.0620)  loss_g2v: 0.0140 (0.0140)  time: 0.2785  data: 0.0005  max mem: 24715
+Epoch: [102]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 962.799  loss: 0.0614 (0.0619)  loss_g1v: 0.0614 (0.0619)  loss_g2v: 0.0139 (0.0140)  time: 0.2788  data: 0.0005  max mem: 24715
+Epoch: [102]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 915.290  loss: 0.0610 (0.0618)  loss_g1v: 0.0610 (0.0618)  loss_g2v: 0.0138 (0.0139)  time: 0.2741  data: 0.0005  max mem: 24715
+Epoch: [102] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:28  loss: 0.1688 (0.1688)  loss_g1v: 0.1688 (0.1688)  loss_g2v: 0.0646 (0.0646)  time: 3.6678  data: 3.5779  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1667 (0.1671)  loss_g1v: 0.1667 (0.1671)  loss_g2v: 0.0623 (0.0630)  time: 0.1180  data: 0.0213  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16703744
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [103]  [  0/187]  eta: 0:08:56  lr: 0.0001  samples/s: 925.306  loss: 0.0600 (0.0600)  loss_g1v: 0.0600 (0.0600)  loss_g2v: 0.0136 (0.0136)  time: 2.8711  data: 2.5942  max mem: 24715
+Epoch: [103]  [ 50/187]  eta: 0:00:48  lr: 0.0001  samples/s: 989.871  loss: 0.0604 (0.0611)  loss_g1v: 0.0604 (0.0611)  loss_g2v: 0.0136 (0.0138)  time: 0.2651  data: 0.0004  max mem: 24715
+Epoch: [103]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 985.336  loss: 0.0611 (0.0611)  loss_g1v: 0.0611 (0.0611)  loss_g2v: 0.0138 (0.0138)  time: 0.2795  data: 0.0005  max mem: 24715
+Epoch: [103]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.317  loss: 0.0606 (0.0611)  loss_g1v: 0.0606 (0.0611)  loss_g2v: 0.0137 (0.0138)  time: 0.2769  data: 0.0005  max mem: 24715
+Epoch: [103] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:06  loss: 0.1672 (0.1672)  loss_g1v: 0.1672 (0.1672)  loss_g2v: 0.0640 (0.0640)  time: 2.7839  data: 2.6939  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1670 (0.1670)  loss_g1v: 0.1670 (0.1670)  loss_g2v: 0.0624 (0.0630)  time: 0.1680  data: 0.0663  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16712561
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [104]  [  0/187]  eta: 0:06:45  lr: 0.0001  samples/s: 909.846  loss: 0.0599 (0.0599)  loss_g1v: 0.0599 (0.0599)  loss_g2v: 0.0133 (0.0133)  time: 2.1699  data: 1.8882  max mem: 24715
+Epoch: [104]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.305  loss: 0.0602 (0.0606)  loss_g1v: 0.0602 (0.0606)  loss_g2v: 0.0135 (0.0136)  time: 0.2841  data: 0.0005  max mem: 24715
+Epoch: [104]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 946.190  loss: 0.0616 (0.0612)  loss_g1v: 0.0616 (0.0612)  loss_g2v: 0.0139 (0.0138)  time: 0.2717  data: 0.0005  max mem: 24715
+Epoch: [104]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 989.049  loss: 0.0619 (0.0612)  loss_g1v: 0.0619 (0.0612)  loss_g2v: 0.0139 (0.0138)  time: 0.2808  data: 0.0005  max mem: 24715
+Epoch: [104] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:27  loss: 0.1655 (0.1655)  loss_g1v: 0.1655 (0.1655)  loss_g2v: 0.0613 (0.0613)  time: 3.6604  data: 3.5703  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1691 (0.1688)  loss_g1v: 0.1691 (0.1688)  loss_g2v: 0.0635 (0.0634)  time: 0.1147  data: 0.0167  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16856259
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [105]  [  0/187]  eta: 0:12:43  lr: 0.0001  samples/s: 881.298  loss: 0.0627 (0.0627)  loss_g1v: 0.0627 (0.0627)  loss_g2v: 0.0140 (0.0140)  time: 4.0820  data: 3.7913  max mem: 24715
+Epoch: [105]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.090  loss: 0.0615 (0.0615)  loss_g1v: 0.0615 (0.0615)  loss_g2v: 0.0138 (0.0139)  time: 0.2636  data: 0.0004  max mem: 24715
+Epoch: [105]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.623  loss: 0.0608 (0.0613)  loss_g1v: 0.0608 (0.0613)  loss_g2v: 0.0137 (0.0138)  time: 0.2609  data: 0.0005  max mem: 24715
+Epoch: [105]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.241  loss: 0.0604 (0.0611)  loss_g1v: 0.0604 (0.0611)  loss_g2v: 0.0136 (0.0138)  time: 0.2757  data: 0.0004  max mem: 24715
+Epoch: [105] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:01  loss: 0.1707 (0.1707)  loss_g1v: 0.1707 (0.1707)  loss_g2v: 0.0654 (0.0654)  time: 2.5633  data: 2.4734  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1687 (0.1684)  loss_g1v: 0.1687 (0.1684)  loss_g2v: 0.0639 (0.0639)  time: 0.1824  data: 0.0879  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16834627
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [106]  [  0/187]  eta: 0:10:37  lr: 0.0001  samples/s: 933.336  loss: 0.0623 (0.0623)  loss_g1v: 0.0623 (0.0623)  loss_g2v: 0.0138 (0.0138)  time: 3.4103  data: 3.1358  max mem: 24715
+Epoch: [106]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.294  loss: 0.0601 (0.0607)  loss_g1v: 0.0601 (0.0607)  loss_g2v: 0.0136 (0.0137)  time: 0.2701  data: 0.0004  max mem: 24715
+Epoch: [106]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.251  loss: 0.0608 (0.0609)  loss_g1v: 0.0608 (0.0609)  loss_g2v: 0.0138 (0.0138)  time: 0.2681  data: 0.0004  max mem: 24715
+Epoch: [106]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 771.927  loss: 0.0604 (0.0609)  loss_g1v: 0.0604 (0.0609)  loss_g2v: 0.0136 (0.0137)  time: 0.2801  data: 0.0004  max mem: 24715
+Epoch: [106] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:49  loss: 0.1666 (0.1666)  loss_g1v: 0.1666 (0.1666)  loss_g2v: 0.0624 (0.0624)  time: 2.0811  data: 1.9912  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1666 (0.1664)  loss_g1v: 0.1666 (0.1664)  loss_g2v: 0.0626 (0.0624)  time: 0.2053  data: 0.1107  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16620927
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [107]  [  0/187]  eta: 0:07:18  lr: 0.0001  samples/s: 903.122  loss: 0.0587 (0.0587)  loss_g1v: 0.0587 (0.0587)  loss_g2v: 0.0134 (0.0134)  time: 2.3441  data: 2.0604  max mem: 24715
+Epoch: [107]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 990.452  loss: 0.0607 (0.0605)  loss_g1v: 0.0607 (0.0605)  loss_g2v: 0.0137 (0.0136)  time: 0.2690  data: 0.0004  max mem: 24715
+Epoch: [107]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 990.909  loss: 0.0607 (0.0606)  loss_g1v: 0.0607 (0.0606)  loss_g2v: 0.0137 (0.0136)  time: 0.2848  data: 0.0004  max mem: 24715
+Epoch: [107]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.257  loss: 0.0606 (0.0608)  loss_g1v: 0.0606 (0.0608)  loss_g2v: 0.0138 (0.0137)  time: 0.2758  data: 0.0004  max mem: 24715
+Epoch: [107] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:26  loss: 0.1666 (0.1666)  loss_g1v: 0.1666 (0.1666)  loss_g2v: 0.0624 (0.0624)  time: 3.6187  data: 3.5289  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1673 (0.1672)  loss_g1v: 0.1673 (0.1672)  loss_g2v: 0.0633 (0.0633)  time: 0.1281  data: 0.0333  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16702272
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [108]  [  0/187]  eta: 0:10:11  lr: 0.0001  samples/s: 902.979  loss: 0.0601 (0.0601)  loss_g1v: 0.0601 (0.0601)  loss_g2v: 0.0132 (0.0132)  time: 3.2693  data: 2.9856  max mem: 24715
+Epoch: [108]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 825.702  loss: 0.0607 (0.0604)  loss_g1v: 0.0607 (0.0604)  loss_g2v: 0.0137 (0.0136)  time: 0.2716  data: 0.0006  max mem: 24715
+Epoch: [108]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 991.714  loss: 0.0603 (0.0605)  loss_g1v: 0.0603 (0.0605)  loss_g2v: 0.0135 (0.0136)  time: 0.2831  data: 0.0004  max mem: 24715
+Epoch: [108]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.258  loss: 0.0604 (0.0605)  loss_g1v: 0.0604 (0.0605)  loss_g2v: 0.0137 (0.0136)  time: 0.2724  data: 0.0004  max mem: 24715
+Epoch: [108] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:03  loss: 0.1658 (0.1658)  loss_g1v: 0.1658 (0.1658)  loss_g2v: 0.0617 (0.0617)  time: 2.6388  data: 2.5488  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1673 (0.1670)  loss_g1v: 0.1673 (0.1670)  loss_g2v: 0.0621 (0.0623)  time: 0.1648  data: 0.0731  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16704316
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [109]  [  0/187]  eta: 0:08:35  lr: 0.0001  samples/s: 759.773  loss: 0.0644 (0.0644)  loss_g1v: 0.0644 (0.0644)  loss_g2v: 0.0147 (0.0147)  time: 2.7569  data: 2.4197  max mem: 24715
+Epoch: [109]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 968.179  loss: 0.0608 (0.0607)  loss_g1v: 0.0608 (0.0607)  loss_g2v: 0.0137 (0.0137)  time: 0.2832  data: 0.0004  max mem: 24715
+Epoch: [109]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 914.720  loss: 0.0603 (0.0605)  loss_g1v: 0.0603 (0.0605)  loss_g2v: 0.0136 (0.0136)  time: 0.2839  data: 0.0004  max mem: 24715
+Epoch: [109]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 861.656  loss: 0.0610 (0.0605)  loss_g1v: 0.0610 (0.0605)  loss_g2v: 0.0139 (0.0136)  time: 0.2689  data: 0.0004  max mem: 24715
+Epoch: [109] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:51  loss: 0.1635 (0.1635)  loss_g1v: 0.1635 (0.1635)  loss_g2v: 0.0598 (0.0598)  time: 2.1518  data: 2.0614  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1657 (0.1662)  loss_g1v: 0.1657 (0.1662)  loss_g2v: 0.0627 (0.0626)  time: 0.1961  data: 0.0969  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16600224
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [110]  [  0/187]  eta: 0:11:25  lr: 0.0001  samples/s: 909.197  loss: 0.0587 (0.0587)  loss_g1v: 0.0587 (0.0587)  loss_g2v: 0.0133 (0.0133)  time: 3.6638  data: 3.3821  max mem: 24715
+Epoch: [110]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.530  loss: 0.0601 (0.0599)  loss_g1v: 0.0601 (0.0599)  loss_g2v: 0.0136 (0.0135)  time: 0.2721  data: 0.0005  max mem: 24715
+Epoch: [110]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 929.480  loss: 0.0610 (0.0601)  loss_g1v: 0.0610 (0.0601)  loss_g2v: 0.0137 (0.0135)  time: 0.2817  data: 0.0004  max mem: 24715
+Epoch: [110]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.067  loss: 0.0592 (0.0600)  loss_g1v: 0.0592 (0.0600)  loss_g2v: 0.0135 (0.0135)  time: 0.2662  data: 0.0005  max mem: 24715
+Epoch: [110] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:18  loss: 0.1663 (0.1663)  loss_g1v: 0.1663 (0.1663)  loss_g2v: 0.0621 (0.0621)  time: 3.2848  data: 3.1948  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1673 (0.1675)  loss_g1v: 0.1673 (0.1675)  loss_g2v: 0.0631 (0.0630)  time: 0.1589  data: 0.0641  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16719028
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [111]  [  0/187]  eta: 0:07:35  lr: 0.0001  samples/s: 761.849  loss: 0.0602 (0.0602)  loss_g1v: 0.0602 (0.0602)  loss_g2v: 0.0139 (0.0139)  time: 2.4334  data: 2.0971  max mem: 24715
+Epoch: [111]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 987.830  loss: 0.0595 (0.0599)  loss_g1v: 0.0595 (0.0599)  loss_g2v: 0.0134 (0.0135)  time: 0.2750  data: 0.0005  max mem: 24715
+Epoch: [111]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 812.572  loss: 0.0600 (0.0600)  loss_g1v: 0.0600 (0.0600)  loss_g2v: 0.0137 (0.0135)  time: 0.2907  data: 0.0005  max mem: 24715
+Epoch: [111]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 815.916  loss: 0.0595 (0.0598)  loss_g1v: 0.0595 (0.0598)  loss_g2v: 0.0135 (0.0135)  time: 0.2844  data: 0.0005  max mem: 24715
+Epoch: [111] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:04  loss: 0.1670 (0.1670)  loss_g1v: 0.1670 (0.1670)  loss_g2v: 0.0623 (0.0623)  time: 2.6925  data: 2.6011  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1670 (0.1671)  loss_g1v: 0.1670 (0.1671)  loss_g2v: 0.0623 (0.0623)  time: 0.1715  data: 0.0712  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16666497
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [112]  [  0/187]  eta: 0:12:03  lr: 0.0001  samples/s: 909.501  loss: 0.0587 (0.0587)  loss_g1v: 0.0587 (0.0587)  loss_g2v: 0.0126 (0.0126)  time: 3.8688  data: 3.5872  max mem: 24715
+Epoch: [112]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 876.747  loss: 0.0595 (0.0596)  loss_g1v: 0.0595 (0.0596)  loss_g2v: 0.0133 (0.0134)  time: 0.2651  data: 0.0004  max mem: 24715
+Epoch: [112]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 903.822  loss: 0.0592 (0.0595)  loss_g1v: 0.0592 (0.0595)  loss_g2v: 0.0134 (0.0134)  time: 0.2859  data: 0.0004  max mem: 24715
+Epoch: [112]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 814.156  loss: 0.0595 (0.0595)  loss_g1v: 0.0595 (0.0595)  loss_g2v: 0.0133 (0.0134)  time: 0.2715  data: 0.0004  max mem: 24715
+Epoch: [112] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:08  loss: 0.1723 (0.1723)  loss_g1v: 0.1723 (0.1723)  loss_g2v: 0.0677 (0.0677)  time: 2.8574  data: 2.7675  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1694 (0.1695)  loss_g1v: 0.1694 (0.1695)  loss_g2v: 0.0645 (0.0650)  time: 0.1617  data: 0.0663  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16934592
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [113]  [  0/187]  eta: 0:09:42  lr: 0.0001  samples/s: 795.915  loss: 0.0630 (0.0630)  loss_g1v: 0.0630 (0.0630)  loss_g2v: 0.0139 (0.0139)  time: 3.1172  data: 2.7954  max mem: 24715
+Epoch: [113]  [ 50/187]  eta: 0:00:45  lr: 0.0001  samples/s: 850.933  loss: 0.0581 (0.0589)  loss_g1v: 0.0581 (0.0589)  loss_g2v: 0.0131 (0.0132)  time: 0.2686  data: 0.0005  max mem: 24715
+Epoch: [113]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 845.098  loss: 0.0596 (0.0591)  loss_g1v: 0.0596 (0.0591)  loss_g2v: 0.0133 (0.0132)  time: 0.2710  data: 0.0005  max mem: 24715
+Epoch: [113]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 791.905  loss: 0.0604 (0.0595)  loss_g1v: 0.0604 (0.0595)  loss_g2v: 0.0135 (0.0134)  time: 0.2792  data: 0.0005  max mem: 24715
+Epoch: [113] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:24  loss: 0.1752 (0.1752)  loss_g1v: 0.1752 (0.1752)  loss_g2v: 0.0669 (0.0669)  time: 3.5166  data: 3.4266  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1735 (0.1740)  loss_g1v: 0.1735 (0.1740)  loss_g2v: 0.0655 (0.0657)  time: 0.1560  data: 0.0619  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17379869
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [114]  [  0/187]  eta: 0:06:47  lr: 0.0001  samples/s: 886.402  loss: 0.0581 (0.0581)  loss_g1v: 0.0581 (0.0581)  loss_g2v: 0.0129 (0.0129)  time: 2.1777  data: 1.8888  max mem: 24715
+Epoch: [114]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 988.813  loss: 0.0586 (0.0589)  loss_g1v: 0.0586 (0.0589)  loss_g2v: 0.0132 (0.0132)  time: 0.2848  data: 0.0004  max mem: 24715
+Epoch: [114]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.104  loss: 0.0592 (0.0591)  loss_g1v: 0.0592 (0.0591)  loss_g2v: 0.0132 (0.0133)  time: 0.2765  data: 0.0004  max mem: 24715
+Epoch: [114]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 990.826  loss: 0.0592 (0.0593)  loss_g1v: 0.0592 (0.0593)  loss_g2v: 0.0133 (0.0133)  time: 0.2869  data: 0.0004  max mem: 24715
+Epoch: [114] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:00:47  loss: 0.1683 (0.1683)  loss_g1v: 0.1683 (0.1683)  loss_g2v: 0.0631 (0.0631)  time: 1.9867  data: 1.8966  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1659 (0.1659)  loss_g1v: 0.1659 (0.1659)  loss_g2v: 0.0627 (0.0623)  time: 0.1958  data: 0.0970  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16607026
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [115]  [  0/187]  eta: 0:08:46  lr: 0.0001  samples/s: 916.749  loss: 0.0584 (0.0584)  loss_g1v: 0.0584 (0.0584)  loss_g2v: 0.0129 (0.0129)  time: 2.8165  data: 2.5370  max mem: 24715
+Epoch: [115]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 988.829  loss: 0.0587 (0.0589)  loss_g1v: 0.0587 (0.0589)  loss_g2v: 0.0131 (0.0132)  time: 0.2761  data: 0.0006  max mem: 24715
+Epoch: [115]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 870.377  loss: 0.0587 (0.0589)  loss_g1v: 0.0587 (0.0589)  loss_g2v: 0.0131 (0.0132)  time: 0.2733  data: 0.0005  max mem: 24715
+Epoch: [115]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 898.352  loss: 0.0606 (0.0592)  loss_g1v: 0.0606 (0.0592)  loss_g2v: 0.0136 (0.0133)  time: 0.2799  data: 0.0005  max mem: 24715
+Epoch: [115] Total time: 0:00:56
+Test:  [ 0/24]  eta: 0:01:18  loss: 0.1712 (0.1712)  loss_g1v: 0.1712 (0.1712)  loss_g2v: 0.0664 (0.0664)  time: 3.2913  data: 3.2013  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1693 (0.1693)  loss_g1v: 0.1693 (0.1693)  loss_g2v: 0.0651 (0.0651)  time: 0.1426  data: 0.0491  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16921581
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [116]  [  0/187]  eta: 0:10:33  lr: 0.0001  samples/s: 896.110  loss: 0.0569 (0.0569)  loss_g1v: 0.0569 (0.0569)  loss_g2v: 0.0125 (0.0125)  time: 3.3865  data: 3.1006  max mem: 24715
+Epoch: [116]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 990.912  loss: 0.0580 (0.0584)  loss_g1v: 0.0580 (0.0584)  loss_g2v: 0.0130 (0.0131)  time: 0.2784  data: 0.0004  max mem: 24715
+Epoch: [116]  [100/187]  eta: 0:00:27  lr: 0.0001  samples/s: 901.288  loss: 0.0588 (0.0591)  loss_g1v: 0.0588 (0.0591)  loss_g2v: 0.0133 (0.0133)  time: 0.2676  data: 0.0005  max mem: 24715
+Epoch: [116]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 991.627  loss: 0.0589 (0.0590)  loss_g1v: 0.0589 (0.0590)  loss_g2v: 0.0133 (0.0133)  time: 0.2707  data: 0.0004  max mem: 24715
+Epoch: [116] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:15  loss: 0.1703 (0.1703)  loss_g1v: 0.1703 (0.1703)  loss_g2v: 0.0634 (0.0634)  time: 3.1609  data: 3.0708  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1728 (0.1730)  loss_g1v: 0.1728 (0.1730)  loss_g2v: 0.0666 (0.0666)  time: 0.1568  data: 0.0588  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.17277047
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [117]  [  0/187]  eta: 0:09:59  lr: 0.0001  samples/s: 894.028  loss: 0.0589 (0.0589)  loss_g1v: 0.0589 (0.0589)  loss_g2v: 0.0132 (0.0132)  time: 3.2073  data: 2.9208  max mem: 24715
+Epoch: [117]  [ 50/187]  eta: 0:00:47  lr: 0.0001  samples/s: 991.019  loss: 0.0589 (0.0588)  loss_g1v: 0.0589 (0.0588)  loss_g2v: 0.0132 (0.0132)  time: 0.2783  data: 0.0044  max mem: 24715
+Epoch: [117]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 981.698  loss: 0.0582 (0.0585)  loss_g1v: 0.0582 (0.0585)  loss_g2v: 0.0130 (0.0131)  time: 0.2780  data: 0.0004  max mem: 24715
+Epoch: [117]  [150/187]  eta: 0:00:11  lr: 0.0001  samples/s: 991.062  loss: 0.0580 (0.0586)  loss_g1v: 0.0580 (0.0586)  loss_g2v: 0.0131 (0.0132)  time: 0.2839  data: 0.0004  max mem: 24715
+Epoch: [117] Total time: 0:00:55
+Test:  [ 0/24]  eta: 0:01:08  loss: 0.1675 (0.1675)  loss_g1v: 0.1675 (0.1675)  loss_g2v: 0.0630 (0.0630)  time: 2.8587  data: 2.7686  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1665 (0.1669)  loss_g1v: 0.1665 (0.1669)  loss_g2v: 0.0622 (0.0626)  time: 0.1686  data: 0.0783  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16730471
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [118]  [  0/187]  eta: 0:07:51  lr: 0.0001  samples/s: 577.588  loss: 0.0581 (0.0581)  loss_g1v: 0.0581 (0.0581)  loss_g2v: 0.0130 (0.0130)  time: 2.5189  data: 2.0755  max mem: 24715
+Epoch: [118]  [ 50/187]  eta: 0:00:46  lr: 0.0001  samples/s: 991.271  loss: 0.0579 (0.0583)  loss_g1v: 0.0579 (0.0583)  loss_g2v: 0.0130 (0.0131)  time: 0.2685  data: 0.0004  max mem: 24715
+Epoch: [118]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 991.571  loss: 0.0589 (0.0585)  loss_g1v: 0.0589 (0.0585)  loss_g2v: 0.0133 (0.0131)  time: 0.2693  data: 0.0004  max mem: 24715
+Epoch: [118]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 989.266  loss: 0.0578 (0.0585)  loss_g1v: 0.0578 (0.0585)  loss_g2v: 0.0130 (0.0131)  time: 0.2712  data: 0.0005  max mem: 24715
+Epoch: [118] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:01:34  loss: 0.1682 (0.1682)  loss_g1v: 0.1682 (0.1682)  loss_g2v: 0.0631 (0.0631)  time: 3.9522  data: 3.8623  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1660 (0.1663)  loss_g1v: 0.1660 (0.1663)  loss_g2v: 0.0618 (0.0621)  time: 0.1225  data: 0.0277  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16607350
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Epoch: [119]  [  0/187]  eta: 0:08:50  lr: 0.0001  samples/s: 795.985  loss: 0.0559 (0.0559)  loss_g1v: 0.0559 (0.0559)  loss_g2v: 0.0125 (0.0125)  time: 2.8375  data: 2.5157  max mem: 24715
+Epoch: [119]  [ 50/187]  eta: 0:00:44  lr: 0.0001  samples/s: 990.976  loss: 0.0585 (0.0583)  loss_g1v: 0.0585 (0.0583)  loss_g2v: 0.0131 (0.0131)  time: 0.2704  data: 0.0005  max mem: 24715
+Epoch: [119]  [100/187]  eta: 0:00:26  lr: 0.0001  samples/s: 989.121  loss: 0.0595 (0.0584)  loss_g1v: 0.0595 (0.0584)  loss_g2v: 0.0136 (0.0131)  time: 0.2747  data: 0.0004  max mem: 24715
+Epoch: [119]  [150/187]  eta: 0:00:10  lr: 0.0001  samples/s: 986.462  loss: 0.0584 (0.0585)  loss_g1v: 0.0584 (0.0585)  loss_g2v: 0.0133 (0.0131)  time: 0.2761  data: 0.0004  max mem: 24715
+Epoch: [119] Total time: 0:00:54
+Test:  [ 0/24]  eta: 0:00:52  loss: 0.1682 (0.1682)  loss_g1v: 0.1682 (0.1682)  loss_g2v: 0.0641 (0.0641)  time: 2.1840  data: 2.0941  max mem: 24715
+Test:  [20/24]  eta: 0:00:01  loss: 0.1662 (0.1666)  loss_g1v: 0.1662 (0.1666)  loss_g2v: 0.0627 (0.0630)  time: 0.1874  data: 0.0952  max mem: 24715
+Test: Total time: 0:00:06
+ * Loss 0.16672813
+
+current best loss:  0.16164938174188137
+current best epoch:  33
+Training time 2:06:11

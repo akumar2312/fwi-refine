@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article."
+title: "Truth-free physics refinement of deep-learning velocity models"
+authors:
+  - family-names: Kumar
+    given-names: Anil
+license: MIT
