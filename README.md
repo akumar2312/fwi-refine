@@ -85,7 +85,7 @@ OpenFWI files.
 | `02_solver_calibration` | calibrates wavelet delay, amplitude, source and receiver depth, stencil and boundary against OpenFWI seismograms, writes `results/calib.json` | minutes |
 | `03_inversionnet_curvefault_b` | trains and tests InversionNet on CurveFault-B with the official code and settings | about 2 h |
 | `04_refinement_curvefault_b` | predictions, modelling-error estimate, 100 random test models, ablations and noise tests (220 refinements), summary | about 10 h |
-| `05_inversionnet_and_refinement_flatvel_b` | trains InversionNet on FlatVel-B and refines 50 random test models plus ablations | about 2 h training + 4 h |
+| `05_inversionnet_and_refinement_flatvel_b` | trains InversionNet on FlatVel-B and refines 50 random test models plus ablations | about 2 h training + 3.5 h refinement |
 
 The notebooks expect the repository's `src/` in `MyDrive/fwi_refine/code/`. Data go to `MyDrive/fwi_refine/data/`
 and results to `MyDrive/fwi_refine/results/`. Every refinement is saved as soon as it finishes, and runs that are
