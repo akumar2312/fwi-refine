@@ -12,9 +12,11 @@ against the same data. The true model is never used, except to score the results
 1. **Stage 1, multistart:** a batched multiscale inversion (5 to 30 Hz) of 8 members in a bounded cosine basis
    centred on the prediction.
 2. **Stage 2, pixel + TV:** a per-cell inversion with total-variation regularisation. Three weights are optimised
-   concurrently, and the weight is chosen by receivers held out of the inversion.
+   concurrently, and the weight is chosen by receivers held out of the inversion. (In the article, a fixed
+   weight of 0.3 did better than this selection; all three results are stored for every model.)
 3. **Quality flag:** the reduced misfit χ²ᵥ of the result. Values well above 1 mean the solver cannot explain the
-   data, and the refined model should not be trusted.
+   data, and the refined model should not be trusted. The flag is incomplete: in the article it caught 16 of 24
+   such failures, with one false alarm in 176 consistent models.
 
 The solver is a differentiable finite-difference code in JAX. It is calibrated to reproduce the seismograms of
 [OpenFWI](https://openfwi-lanl.github.io/), which were computed with a different code. All costs are counted in
