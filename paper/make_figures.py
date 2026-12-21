@@ -108,10 +108,10 @@ def fig_ablation():
     """Per-model change in MAE relative to the InversionNet prediction for every variant (CurveFault-B subset)."""
     sub = design("cfb")["sub"]
     tags = [("ms_l2", "single-start\nFWI"), ("ms", "multistart"), ("ms_long", "multistart\n(33k)"), ("px_only", "pixel\nonly"),
-            ("ms_px", "multistart\n+ pixel"), ("mean_ms_px", "mean model\n+ both stages")]
+            ("ss_ms_px", "single-start\n+ pixel"), ("ms_px", "multistart\n+ pixel"), ("mean_ms_px", "mean model\n+ both stages")]
     inv = np.array([J("cfb", "invnet", g)["mae_n"] for g in sub])
     D = [np.array([J("cfb", t, g)["mae_n"] for g in sub]) - inv for t, _ in tags]
-    fig, a = plt.subplots(figsize=(7.0, 2.8), constrained_layout=True)
+    fig, a = plt.subplots(figsize=(7.4, 2.8), constrained_layout=True)
     a.axhline(0, color=C_GREY, lw=0.8)
     bp = a.boxplot(D, widths=0.5, showfliers=False, patch_artist=True, medianprops=dict(color="black", lw=1.2))
     for k, b in enumerate(bp["boxes"]):
@@ -143,19 +143,21 @@ def fig_noise():
 
 
 def fig_fvb_diag():
-    """FlatVel-B: solver fidelity (chi2 of the true model) against the change in MAE; open = flagged (refined chi2 > 2)."""
-    T = design("fvb")["test"]
-    I = [J("fvb", "invnet", g) for g in T]; P = [J("fvb", "ms_px", g) for g in T]
-    ct = np.array([p["chi2_true"] for p in P]); d = np.array([p["mae_n"] - i["mae_n"] for p, i in zip(P, I)])
-    fl = np.array([p["chi2"] > 2 for p in P])
-    fig, a = plt.subplots(figsize=(3.6, 2.9), constrained_layout=True)
-    a.axhline(0, color=C_GREY, lw=0.8); a.axvline(2, color=C_GREY, lw=0.8, ls="--")
-    a.scatter(ct[~fl], d[~fl], s=18, color=C_REF, label=r"refined $\chi^2_\nu\leq2$", zorder=3)
-    a.scatter(ct[fl], d[fl], s=22, facecolors="none", edgecolors=C_INV, linewidths=1.2, label=r"flagged: refined $\chi^2_\nu>2$", zorder=3)
-    a.set_xscale("log"); a.set_yscale("symlog", linthresh=0.02); a.set_yticks([-0.02, 0, 0.02, 0.1, 0.5]); a.set_yticklabels(["-0.02", "0", "0.02", "0.1", "0.5"])
-    a.set_xlabel(r"$\chi^2_\nu$ of true model (solver fidelity)"); a.set_ylabel("MAE change vs InversionNet")
-    a.text(2.2, -0.03, "true model not explained\nby solver (right of line)", fontsize=6.5, color=C_GREY, va="top")
-    a.legend(frameon=False, fontsize=7, loc="upper left"); a.spines[["top", "right"]].set_visible(False)
+    """FlatVel-B (a) and CurveVel-B (b): solver fidelity (chi2 of the true model) against the change in MAE; open = flagged (refined chi2 > 2)."""
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.9), constrained_layout=True, sharey=True)
+    for a, fam, name in ((ax[0], "fvb", "(a) FlatVel-B"), (ax[1], "cvb", "(b) CurveVel-B (pre-registered)")):
+        T = design(fam)["test"]
+        I = [J(fam, "invnet", g) for g in T]; P = [J(fam, "ms_px", g) for g in T]
+        ct = np.array([p["chi2_true"] for p in P]); d = np.array([p["mae_n"] - i["mae_n"] for p, i in zip(P, I)])
+        fl = np.array([p["chi2"] > 2 for p in P])
+        a.axhline(0, color=C_GREY, lw=0.8); a.axvline(2, color=C_GREY, lw=0.8, ls="--")
+        a.scatter(ct[~fl], d[~fl], s=18, color=C_REF, label=r"refined $\chi^2_\nu\leq2$", zorder=3)
+        a.scatter(ct[fl], d[fl], s=22, facecolors="none", edgecolors=C_INV, linewidths=1.2, label=r"flagged: refined $\chi^2_\nu>2$", zorder=3)
+        a.set_xscale("log"); a.set_yscale("symlog", linthresh=0.02); a.set_yticks([-0.02, 0, 0.02, 0.1, 0.5]); a.set_yticklabels(["-0.02", "0", "0.02", "0.1", "0.5"])
+        a.set_xlabel(r"$\chi^2_\nu$ of true model (solver fidelity)"); a.set_title(name, fontsize=8, loc="left")
+        a.text(2.2, -0.03, "true model not explained\nby solver (right of line)", fontsize=6.5, color=C_GREY, va="top")
+        a.spines[["top", "right"]].set_visible(False)
+    ax[0].set_ylabel("MAE change vs InversionNet"); ax[0].legend(frameon=False, fontsize=7, loc="upper left")
     fig.savefig(f"{OUT}/fig_fvb_diag.pdf"); plt.close(fig)
 
 

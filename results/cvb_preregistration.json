@@ -1,0 +1,31 @@
+{
+ "created_utc": "2026-12-20T19:05:24+00:00",
+ "purpose": "Independent validation on a third OpenFWI family (CurveVel-B) of rules formulated after the CurveFault-B and FlatVel-B results. Written before any CurveVel-B data were downloaded; nothing below may be changed after results exist.",
+ "family": "cvb (OpenFWI CurveVel-B, official 24k/6k split)",
+ "network": "InversionNet, official OpenFWI code at commit 48754806, l1 loss, 120 epochs, default settings; final-epoch weights (model_120) start the refinement",
+ "solver_calibration": "the CurveFault-B calibration constants (t0=0.073 s, amp, 4th order, no free surface, source/receiver depth 1 cell, npad=100), not re-tuned on CurveVel-B",
+ "sigma_model": "median RMS residual of 30 training models of the first training file (as for the other families)",
+ "test_models": "50 validation models: numpy default_rng(2026).permutation(range(6000))[:50]",
+ "refinement": {
+  "B_MS": 24000,
+  "B_PX": 9000,
+  "alphas": [
+   0.03,
+   0.1,
+   0.3
+  ],
+  "stage1": "multistart, 8 members",
+  "selection": "held-out receivers (as published method)"
+ },
+ "primary_endpoints": [
+  "quality flag: refined chi2 > 2; precision and recall against true-model chi2 > 2 (solver cannot explain the data)",
+  "refined vs InversionNet over all 50 models: mean and median MAE, SSIM, number improved, Wilcoxon signed-rank p",
+  "with the flag applied (flagged models fall back to the InversionNet prediction): mean and median MAE"
+ ],
+ "secondary_endpoints": [
+  "alpha choice: fixed alpha=0.3 vs held-out selection (mean MAE, models better/worse)",
+  "discrepancy principle fixed in advance: largest alpha with chi2 <= 1.5 (else smallest chi2)",
+  "rank correlation of true-model chi2 with the mean velocity of the top model row"
+ ],
+ "decision_rule": "All endpoints are reported whatever the outcome."
+}

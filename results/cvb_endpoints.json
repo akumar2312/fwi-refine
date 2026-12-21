@@ -1,0 +1,30 @@
+{
+ "n": 50,
+ "n_true_inconsistent": 13,
+ "n_flagged": 7,
+ "flagged_and_inconsistent": 7,
+ "precision": 1.0,
+ "recall": 0.5384615384615384,
+ "mae_inv_mean": 0.14712013755580355,
+ "mae_ref_mean": 0.16392726598008342,
+ "mae_inv_median": 0.14239432154648968,
+ "mae_ref_median": 0.15186964911843642,
+ "ssim_inv": 0.6803474467992783,
+ "ssim_ref": 0.6957414275407792,
+ "improved": 24,
+ "wilcoxon_p": 0.8258163298101913,
+ "mae_flagrule_mean": 0.1405290659176366,
+ "mae_flagrule_median": 0.13831486144604327,
+ "chi2_inv_median": 132.87857818603516,
+ "chi2_ref_median": 1.0280637741088867,
+ "chi2_true_median": 0.8961567282676697,
+ "mae_fixed_alpha": [
+  0.17087143184191647,
+  0.16248039589279062,
+  0.15060100830676024
+ ],
+ "selected_better_than_alpha03": 0,
+ "selected_worse_than_alpha03": 38,
+ "mae_discrepancy_1p5": 0.15857325289082427,
+ "rho_chi2true_vsurface": 0.9348603810709281
+}

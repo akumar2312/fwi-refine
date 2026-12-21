@@ -1,9 +1,9 @@
-# fwi-refine: truth-free physics refinement of deep-learning velocity models
+# fwi-refine: ground-truth-independent physics-based refinement of learned seismic velocity models
 
 Code, notebooks and per-model results for the article
 
-> A. Kumar, *Truth-free physics refinement of deep-learning velocity models: a GPU framework for multistart and
-> total-variation full-waveform inversion* (submitted to Computers & Geosciences).
+> A. Kumar, *Ground-truth-independent physics-based refinement of learned seismic velocity models*
+> (submitted to Computers & Geosciences).
 
 Networks such as InversionNet predict a velocity model from seismic data in milliseconds, but the prediction is not
 required to explain the data. This repository refines the prediction by acoustic full-waveform inversion (FWI)
@@ -27,6 +27,7 @@ shot solves, so variants are compared at equal budget.
 | `src/mfwi.py` | solver, data processing, parameterisation, batched L-BFGS, stage 1 (`run_method`), stage 2 (`pixel_stage`), metrics |
 | `src/hybrid.py` | experiment driver: InversionNet predictions, modelling-error estimate, all compared variants, saving of every run |
 | `src/fvb_train.py` | InversionNet training and testing on FlatVel-B with the official OpenFWI code (background job) |
+| `src/cvb_pipeline.py` | CurveVel-B download, InversionNet training and testing (background job of notebook 06) |
 | `examples/quickstart.py` | self-contained CPU demo, no data or network needed (about 7 min) |
 | `notebooks/` | the executed notebooks that produced every number in the article (Google Colab, A100), with their outputs |
 | `results/` | solver calibration, test-model lists, per-model results (JSON + NPZ) and InversionNet logs |
@@ -86,6 +87,7 @@ OpenFWI files.
 | `03_inversionnet_curvefault_b` | trains and tests InversionNet on CurveFault-B with the official code and settings | about 2 h |
 | `04_refinement_curvefault_b` | predictions, modelling-error estimate, 100 random test models, ablations and noise tests (220 refinements), summary | about 10 h |
 | `05_inversionnet_and_refinement_flatvel_b` | trains InversionNet on FlatVel-B and refines 50 random test models plus ablations | about 2 h training + 3.5 h refinement |
+| `06_reviewer_analyses_curvevel_b` | single-start + TV ablation, solver-mismatch check, and the pre-registered CurveVel-B validation (protocol in `results/cvb_preregistration.json`, written before the data were downloaded) | 2.6 h ablation + 2.2 h training + 3 h refinement |
 
 The notebooks expect the repository's `src/` in `MyDrive/fwi_refine/code/`. Data go to `MyDrive/fwi_refine/data/`
 and results to `MyDrive/fwi_refine/results/`. Every refinement is saved as soon as it finishes, and runs that are
@@ -97,11 +99,13 @@ recompute predictions. The stored results already contain each prediction as the
 
 ## Results format
 
-`results/hyb_cfb/` (CurveFault-B) and `results/hyb_fvb/` (FlatVel-B) contain one pair of files per run,
+`results/hyb_cfb/` (CurveFault-B), `results/hyb_fvb/` (FlatVel-B) and `results/hyb_cvb/` (CurveVel-B) contain one pair of files per run,
 `{variant}__{family}{index}.json` (metrics and settings) and `.npz` (the velocity model `v`, in m/s, 70 x 70). The
 index is the position in the OpenFWI validation split (file = index // 500, sample = index % 500). The variants and
 the JSON fields are described in [docs/USER_GUIDE.md](docs/USER_GUIDE.md). The test models are listed in
-`results/{family}_design.json`.
+`results/{family}_design.json`. The CurveVel-B endpoints are in `results/cvb_endpoints.json`, and the
+solver-mismatch check (amplitude scale, time shift, early and late residuals of each true model) in
+`results/solver_check_{cfb,fvb}.json`.
 
 ## License
 

@@ -9,7 +9,8 @@ import numpy as np
 import mfwi as M
 
 FAM = {"cfb": dict(ds="curvefault-b", split="curvefault_b", dmin=-24.93, dmax=50.98),
-       "fvb": dict(ds="flatvel-b", split="flatvel_b", dmin=-27.17, dmax=56.05)}
+       "fvb": dict(ds="flatvel-b", split="flatvel_b", dmin=-27.17, dmax=56.05),
+       "cvb": dict(ds="curvevel-b", split="curvevel_b", dmin=-29.04, dmax=57.03)}   # data range from OpenFWI's dataset_config.json
 PILOT = {"cfb": {0, 250, 2000, 2250, 4000, 4250}}             # the 6 models of notebook 07, used to design the method; excluded from tests
 ALPHAS = (0.03, 0.1, 0.3)                                     # TV weights of the pixel stage (held-out receivers pick one)
 B_MS, B_PX = 24000, 9000                                      # shot-solve budgets: multistart, pixel stage
@@ -123,12 +124,12 @@ class Bench:
 
     def done(self, tag, g): return os.path.exists(f"{self.out}/{tag}__{self.fam}{g}.json")
 
-    def ms_px(self, g, v0, prefix, noise=0.01, seed=0):
-        """multistart (B_MS) from v0, then the pixel stage (B_PX); saves both stages"""
+    def ms_px(self, g, v0, prefix, noise=0.01, seed=0, method="multistart"):
+        """stage 1 (multistart, or single start with method="ms_l2"; B_MS) from v0, then the pixel stage (B_PX); saves both stages"""
         vt = self.VT[g]
         if self.done(prefix + "ms_px", g): return
         pb = self.problem(g, v0, noise, seed)
-        t = time.time(); o = M.run_method(pb, "multistart", vt, seed=seed, cfg=dict(budget=B_MS)); t1 = time.time() - t
+        t = time.time(); o = M.run_method(pb, method, vt, seed=seed, cfg=dict(budget=B_MS)); t1 = time.time() - t
         self.save(prefix + "ms", g, o["v"], pb, vt, pb.v_init, dict(chi2=o["chi2"], chi2_start=pb.chi2_of_v(pb.v_init), solves=o["solves"], wall=t1))
         t = time.time(); s0 = pb.eng.solves
         v, info = M.pixel_stage(pb, o["v"], alphas=ALPHAS, budget=B_PX); t2 = time.time() - t
@@ -156,6 +157,8 @@ class Bench:
             pb = self.problem(g, vp); t = time.time()
             o = M.run_method(pb, "multistart" if kind == "ms_long" else "ms_l2", vt, cfg=dict(budget=B_MS + B_PX if kind == "ms_long" else B_MS))
             return self.save(kind, g, o["v"], pb, vt, pb.v_init, dict(chi2=o["chi2"], solves=o["solves"], wall=time.time() - t))
+        if kind == "ss_px":                                   # ablation: single-start stage 1, then the pixel stage (same 33k budget)
+            return self.ms_px(g, vp, "ss_", method="ms_l2")
         if kind == "mean":                                    # no deep learning: start from the mean training model
             return self.ms_px(g, self.v_mean, "mean_")
         if kind.startswith("noise"):                          # noisier data, for the network and for the refinement

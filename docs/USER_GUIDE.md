@@ -94,6 +94,7 @@ models whose true model also had χ²ᵥ > 2, and no consistent model.
 |---|---|---|---|
 | `main` | InversionNet start, stage 1 + stage 2 | 24 000 + 9 000 | `invnet`, `ms`, `ms_px` |
 | `ms_l2` | single-start stage 1 | 24 000 | `ms_l2` |
+| `ss_px` | single-start stage 1, then stage 2 | 24 000 + 9 000 | `ss_ms`, `ss_ms_px` |
 | `ms_long` | multistart with the full budget | 33 000 | `ms_long` |
 | `px_only` | stage 2 directly from the prediction | 33 000 | `px_only` |
 | `mean` | stages 1 + 2 from the mean training model (no deep learning) | 33 000 | `mean_ms`, `mean_ms_px` |

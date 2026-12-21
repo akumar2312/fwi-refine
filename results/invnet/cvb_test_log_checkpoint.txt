@@ -1,0 +1,16 @@
+Namespace(device='cuda', dataset='curvevel-b', file_size=None, anno_path='split_files', val_anno='split_files/curvevel_b_val_local.txt', output_path='/content/drive/MyDrive/fwi_refine/results/invnet/cvb_invnet_l1/', save_name='cvb_invnet_l1', suffix=None, model='InversionNet', norm='bn', up_mode=None, sample_spatial=1.0, sample_temporal=1, batch_size=50, workers=8, k=1, resume='/content/drive/MyDrive/fwi_refine/results/invnet/cvb_invnet_l1/checkpoint.pth', vis=False, vis_suffix=None, vis_batch=0, vis_sample=0, missing=0, std=0)
+torch version:  2.14.1+cu130
+torchvision version:  0.29.1+cu130
+Loading data
+Loading validation data
+Creating data loaders
+Creating model
+/content/drive/MyDrive/fwi_refine/results/invnet/cvb_invnet_l1/checkpoint.pth
+Loaded model checkpoint at Epoch 113 / Step 10602.
+Start testing
+MAE: 0.15135593712329865
+MSE: 0.08425106108188629
+SSIM: 0.6707579493522644
+ * Velocity MAE: 227.0338897705078
+ * Velocity MSE: 189564.921875
+Testing time 0:00:14

@@ -83,6 +83,28 @@ fin = json.load(open(f"{R}/invnet_final_metrics.json")) if os.path.exists(f"{R}/
 N["FinMaeCfb"] = f4(fin.get("cfb", {}).get("mae_n")); N["FinMaeFvb"] = f4(fin_f["mae"]) if fin_f else f4(fin.get("fvb", {}).get("mae_n"))
 N["FvbSummary"] = (f"changes the MAE from {N['InvMaeFvb']} to {N['PxMaeFvb']} and the SSIM from {N['InvSsimFvb']} to {N['PxSsimFvb']}"
                    if done_f else "is reported in Section 5.5")
+# ---- CurveVel-B: pre-registered validation (results/cvb_preregistration.json); endpoints from results/cvb_endpoints.json
+cvb = load("cvb"); dz = json.load(open(f"{R}/cvb_design.json")); E = json.load(open(f"{R}/cvb_endpoints.json"))
+TZ = [g for g in dz["test"] if g in cvb.get("ms_px", {})]
+rz = test_log(f"{R}/invnet/cvb_test_log_checkpoint.txt"); fz = test_log(f"{R}/invnet/cvb_test_log_model_120.txt")
+N["RepMaeCvb"], N["RepRmseCvb"], N["RepSsimCvb"] = f4(rz["mae"]), f4(rz["rmse"]), f4(rz["ssim"]); N["FinMaeCvb"] = f4(fz["mae"])
+N["NtestCvb"] = str(len(TZ)); N["SigmaModCvb"] = f"{dz['sigma_model']:.4f}"
+for k_, v_ in (("InvMaeCvb", f4(E["mae_inv_mean"])), ("PxMaeCvb", f4(E["mae_ref_mean"])), ("InvMaeMedCvb", f3(E["mae_inv_median"])), ("PxMaeMedCvb", f3(E["mae_ref_median"])),
+               ("InvSsimCvb", f3(E["ssim_inv"])), ("PxSsimCvb", f3(E["ssim_ref"])), ("PxImprCvb", str(E["improved"])), ("PxPCvb", f2(E["wilcoxon_p"])),
+               ("FlagMaeCvb", f4(E["mae_flagrule_mean"])), ("FlagMaeMedCvb", f3(E["mae_flagrule_median"])), ("InvChiMedCvb", f0(E["chi2_inv_median"])),
+               ("PxChiMedCvb", f2(E["chi2_ref_median"])), ("TrueChiMedCvb", f2(E["chi2_true_median"])), ("NbadCvb", str(E["n_true_inconsistent"])),
+               ("NflagCvb", str(E["n_flagged"])), ("NhitCvb", str(E["flagged_and_inconsistent"])), ("AlphaMaeCvb", "/".join(f3(x) for x in E["mae_fixed_alpha"])),
+               ("AlphaWorseCvb", str(E["selected_worse_than_alpha03"])), ("DiscMaeCvb", f3(E["mae_discrepancy_1p5"])), ("RhoCvb", f2(E["rho_chi2true_vsurface"]))):
+    N[k_] = v_
+mi = np.array([cvb["invnet"][g]["mae_n"] for g in TZ]); mp = np.array([cvb["ms_px"][g]["mae_n"] for g in TZ]); ct = np.array([cvb["ms_px"][g]["chi2_true"] for g in TZ])
+cp = np.array([cvb["ms_px"][g]["chi2"] for g in TZ]); ok = ct <= 2; miss = (~ok) & (cp <= 2)
+from scipy.stats import wilcoxon
+N["NokCvb"] = str(int(ok.sum())); N["OkInvMaeCvb"] = f3(mi[ok].mean()); N["OkPxMaeCvb"] = f3(mp[ok].mean())
+N["OkInvMedCvb"] = f3(np.median(mi[ok])); N["OkPxMedCvb"] = f3(np.median(mp[ok])); N["OkImprCvb"] = str(int((mp < mi)[ok].sum())); N["OkPCvb"] = f3(wilcoxon(mi[ok], mp[ok]).pvalue)
+N["BadInvMaeCvb"] = f3(mi[~ok].mean()); N["BadPxMaeCvb"] = f3(mp[~ok].mean()); N["BadWorseCvb"] = str(int((mp > mi)[~ok].sum()))
+N["NmissCvb"] = str(int(miss.sum())); N["MissChiTrueCvb"] = f"{ct[miss].min():.2f}--{ct[miss].max():.2f}"; N["MissChiRefCvb"] = f"{cp[miss].min():.2f}--{cp[miss].max():.2f}"
+ms_ = np.array([cvb["ms"][g]["mae_n"] for g in TZ]); N["MsMaeCvb"] = f4(ms_.mean()); N["MsImprCvb"] = str(int((ms_ < mi).sum()))
+
 for k_ in ("AblationText", "NoiseText", "FvbText"):
     N.setdefault(k_, "\\textcolor{red}{[to be written from the executed results]}")
 
@@ -108,7 +130,7 @@ sub = [g for g in SUB_C if g in cfb.get("ms_px", {})]
 with open(f"{OUT}/tab_ablation.tex", "w") as f:
     f.write("\\begin{tabular}{lcccccc}\n\\toprule\nVariant (budget) & MAE & RMSE & SSIM & MAE (m/s) & $\\chi^2_\\nu$ & $n$ \\\\\n\\midrule\n")
     for m, nm in (("invnet", "InversionNet"), ("ms_l2", "Single-start FWI (24k)"), ("ms", "Multistart (24k)"), ("ms_long", "Multistart (33k)"),
-                  ("px_only", "Pixel only (33k)"), ("ms_px", "Multistart + pixel (33k)"), ("mean_ms", "Mean model + multistart (24k)"),
+                  ("px_only", "Pixel only (33k)"), ("ss_ms_px", "Single-start + pixel (33k)"), ("ms_px", "Multistart + pixel (33k)"), ("mean_ms", "Mean model + multistart (24k)"),
                   ("mean_ms_px", "Mean model + multistart + pixel (33k)")):
         f.write(row(cfb, m, sub, nm))
     f.write("\\midrule\n")
