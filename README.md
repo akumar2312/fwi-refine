@@ -95,9 +95,10 @@ The notebooks expect the repository's `src/` in `MyDrive/fwi_refine/code/`. Data
 and results to `MyDrive/fwi_refine/results/`. Every refinement is saved as soon as it finishes, and runs that are
 already finished are skipped on restart.
 
-**Trained networks.** The InversionNet weights used in the article (final epoch, `model_120.pth`, for both families)
-are distributed as release assets of this repository, because GitHub limits files to 100 MB. They are needed only to
-recompute predictions. The stored results already contain each prediction as the `invnet` run.
+**Trained networks.** The InversionNet weights used in the article (final epoch, for CurveFault-B, FlatVel-B and
+CurveVel-B) are archived on Zenodo: https://doi.org/10.5281/zenodo.25460013 (`inversionnet_curvefault_b.pth`,
+`inversionnet_flatvel_b.pth`, `inversionnet_curvevel_b.pth`). They are needed only to recompute predictions. The
+stored results already contain each prediction as the `invnet` run.
 
 ## Results format
 
